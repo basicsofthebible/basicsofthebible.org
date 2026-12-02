@@ -4,7 +4,7 @@ title: "Revelation Explainer"
 caption: "Visual Guide to the Book of Revelation"
 description: >
   A 138-slide visual presentation using illustrations, diagrams, biblical text, and cross-reference analysis to explain the structure and imagery of Revelation.
-date: 1 Jan 2025
+date: 30 Nov 2026
 image:
   path: /assets/img/projects/revfourhorsemen.png
   srcset:

@@ -32,7 +32,7 @@ This 138-slide presentation provides a visual guide to the book of Revelation an
 {:.figcaption}
 
 ![Color-coded outline titled Revelation at a glance summarizing the chapters of Revelation from chapter 1 through chapters 21–22](/assets/img/projects/revataglance.png){:.lead width="1280" height="720" loading="lazy"}
-*Revelation’s structural sections (sevents, interludes, fulfillments) color-coded according to the conventions used in the Structure of Revelation graphic. (created with PowerPoint)*
+*Revelation’s structural sections (sevens, interludes, fulfillments) color-coded according to the conventions used in the Structure of Revelation graphic. (created with PowerPoint)*
 {:.figcaption}
 
 ![Four vertical illustrations titled Four Living Creatures depicting a lion, an ox, a human-like figure, and an eagle](/assets/img/projects/revfourlivingcreatures.png){:.lead width="1280" height="720" loading="lazy"}
@@ -40,7 +40,7 @@ This 138-slide presentation provides a visual guide to the book of Revelation an
 {:.figcaption}
 
 ![Slide titled Second Seven: Seven Seals quoting Revelation 5:1 beside a scroll sealed with seven wax seals](/assets/img/projects/rev7seals.png){:.lead width="1280" height="720" loading="lazy"}
-*A conceptual imagination of the scroll with the seven seals. (created with DALL-E)*
+*A conceptual imagination of the scroll with the seven seals in Revelation 5. (created with DALL-E)*
 {:.figcaption}
 
 ![Slide titled Signs in Heaven quoting Revelation 6:12–13 beside an illustration of a darkened sun, red moon, and fractured landscape](/assets/img/projects/revsignsinheaven.png){:.lead width="1280" height="720" loading="lazy"}

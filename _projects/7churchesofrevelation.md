@@ -23,6 +23,8 @@ The graphic also includes brief summaries of interpretive frameworks and numeric
 
 For an overview of the book’s visions and interludes, see [Structure of Revelation](/projects/structureofrevelation/). Both graphics and the accompanying presentation are available below.
 
+For further visual explanations of the book, see the [Revelation Explainer](/projects/revelationexplainer/) presentation.
+
 [Ver esta página en español](/projects/las7iglesiasdelapocalipsis/).
 
 ## Downloads

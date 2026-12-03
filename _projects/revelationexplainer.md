@@ -21,6 +21,8 @@ This 138-slide presentation provides a visual guide to the book of Revelation an
 
 [Download the complete Revelation Graphic Explainer (PDF)](/assets/pdfs/RevelationGraphicExplainer_v102.pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> Presentation, 138 slides, 16:9 format, 19.9 MB
 
+[Ver esta página en español](/projects/guiavisualdelapocalipsis/).
+
 ## Selected Slides
 
 ![Slide titled Revelation 1:1-2 showing the opening verses of Revelation over an illustration of John writing](/assets/img/projects/revjohnsvision.png){:.lead width="1280" height="720" loading="lazy"}

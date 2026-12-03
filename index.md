@@ -18,6 +18,7 @@ The groundwork for Basics of the Bible was laid in 2007 when I created study gui
 * [Basics of the Bible Study Guide](studyguide/Introduction.md){:.heading.flip-title} --- A self-directed reading plan and study guide for people that are new to the Bible and want to learn what it means to be a follower of Jesus.
 * [Psalm 119](_projects/psalm119.md){:.heading.flip-title} --- A visualization of the acrostic structure of the longest psalm in the Bible. 
 * [Structure of Revelation](_projects/structureofrevelation.md){:.heading.flip-title} --- A graphical map of the complex structure of the book of Revelation.
+* [Biblical Military Events](_projects/biblicalmilitaryevents.md){:.heading.flip-title} --- An interactive map of biblical military events.
 * [Projects](projects/){:.heading.flip-title} --- My portfolio of Bible graphics. 
 
 ## Share <span class="icon-qrcode"></span>

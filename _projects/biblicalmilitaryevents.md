@@ -28,3 +28,19 @@ Not all biblical military events have identifiable locations, and some locations
 [**Explore the interactive map**](https://basicsofthebible.org/bme/){:.heading.flip-title}
 
 [GitHub documentation](https://github.com/basicsofthebible/resources/tree/main/docs/biblicalmilitaryevents)
+
+![Biblical Military Events interactive map displaying the EOX Sentinel-2 Cloudless satellite imagery layer](/assets/img/projects/bmeeoxsentinal2.png){:.lead width="1280" height="720" loading="lazy"}
+*The EOX Sentinel-2 Cloudless satellite imagery layer offers a photorealistic alternative to the default terrain map.*
+{:.figcaption}
+
+![Biblical Military Events map popup for David and Goliath at the Valley of Elah](/assets/img/projects/bmedavidandgoliath.png){:.lead width="1280" height="720" loading="lazy"}
+*David and Goliath at the Valley of Elah (1 Samuel 17:1–54), placed at an approximate locality and dated in the source chronology to 1066 BCE.*
+{:.figcaption}
+
+![Biblical Military Events map popup for Ahab falls at Ramoth-gilead](/assets/img/projects/bmeahab.png){:.lead width="1280" height="720" loading="lazy"}
+*Ahab falls at Ramoth-gilead (1 Kings 22:29–38; 2 Chronicles 18:28–34), an undated event in the dataset.*
+{:.figcaption}
+
+![Biblical Military Events map popup for the Battle of Halys (Battle of the Eclipse)](/assets/img/projects/bmebattleofhalys.png){:.lead width="1280" height="720" loading="lazy"}
+*The Battle of Halys (also known as the Battle of the Eclipse) in 585 BC, mapped at an approximate locality near Dağyurdu with an uncertain battlefield location.*
+{:.figcaption}

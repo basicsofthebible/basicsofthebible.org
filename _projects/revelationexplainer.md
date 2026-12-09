@@ -21,7 +21,7 @@ This 138-slide presentation provides a visual guide to the book of Revelation an
 
 [Download the complete Revelation Graphic Explainer (PDF)](/assets/pdfs/RevelationGraphicExplainer_v102.pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> Presentation, 138 slides, 16:9 format, 19.9 MB
 
-[Ver esta página en español](/projects/guiavisualdelapocalipsis/).
+[Ver esta página en español](/projects/guiavisualdelapocalipsis/){:.btn.btn-primary}
 
 ## Selected Slides
 

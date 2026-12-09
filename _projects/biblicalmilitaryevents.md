@@ -25,9 +25,11 @@ The development of this resource benefited greatly from the work of my friend Ro
 
 Not all biblical military events have identifiable locations, and some locations and dates remain uncertain. The map distinguishes approximate biblical locations and provides Scripture references and source information where available.
 
-[**Explore the interactive map**](https://basicsofthebible.org/bme/){:.heading.flip-title}
+[Explore the interactive map](/bme/){:.btn.btn-primary}
 
-[GitHub documentation](https://github.com/basicsofthebible/resources/tree/main/docs/biblicalmilitaryevents)
+---
+
+### Example events
 
 ![Biblical Military Events interactive map displaying the EOX Sentinel-2 Cloudless satellite imagery layer](/assets/img/projects/bmeeoxsentinal2.png){:.lead width="1280" height="720" loading="lazy"}
 *The EOX Sentinel-2 Cloudless satellite imagery layer offers a photorealistic alternative to the default terrain map.*
@@ -44,3 +46,7 @@ Not all biblical military events have identifiable locations, and some locations
 ![Biblical Military Events map popup for the Battle of Halys (Battle of the Eclipse)](/assets/img/projects/bmebattleofhalys.png){:.lead width="1280" height="720" loading="lazy"}
 *The Battle of Halys (also known as the Battle of the Eclipse) in 585 BC, mapped at an approximate locality near Dağyurdu with an uncertain battlefield location.*
 {:.figcaption}
+
+---
+
+For details on how the map data sources and  events were selected, see the [GitHub documentation](https://github.com/basicsofthebible/resources/tree/main/docs/biblicalmilitaryevents).

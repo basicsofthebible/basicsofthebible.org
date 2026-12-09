@@ -24,7 +24,7 @@ Incluye recuentos de referencias cruzadas basados en [datos de OpenBible.info](h
 
 Para examinar los mensajes de Apocalipsis 2–3, consulta [Las siete iglesias del Apocalipsis](/projects/las7iglesiasdelapocalipsis/). Para explorar el libro con más explicaciones visuales, consulta la presentación [Guía visual del Apocalipsis](/projects/guiavisualdelapocalipsis/). El PDF *La revelación de Jesucristo* contiene ambos gráficos. La presentación explicativa conserva algunos elementos en inglés.
 
-[Read this page in English](/projects/structureofrevelation/).
+[Read this page in English](/projects/structureofrevelation/){:.btn.btn-primary}
 
 ## Cómo leer el gráfico
 

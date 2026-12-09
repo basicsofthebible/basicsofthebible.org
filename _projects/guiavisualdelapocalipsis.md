@@ -22,7 +22,7 @@ Esta presentación de 138 diapositivas ofrece una guía visual del libro de Apoc
 
 [Descargar la Presentación gráfica explicativa del Apocalipsis completa (PDF)](/assets/pdfs/GraficoExplicativoApocalipsis_v102.pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> 138 diapositivas, formato 16:9, 20.1 MB
 
-[Read this page in English](/projects/revelationexplainer/).
+[Read this page in English](/projects/revelationexplainer/){:.btn.btn-primary}
 
 ## Diapositivas seleccionadas
 

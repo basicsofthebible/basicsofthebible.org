@@ -49,4 +49,5 @@ Not all biblical military events have identifiable locations, and some locations
 
 ---
 
+### For more information
 For details on how the map data sources and  events were selected, see the [GitHub documentation](https://github.com/basicsofthebible/resources/tree/main/docs/biblicalmilitaryevents).

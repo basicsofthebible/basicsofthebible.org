@@ -20,7 +20,7 @@ Ich habe diese Grafik erstellt, um sowohl die Struktur der Bibel zu visualisiere
 
 Übersetzt von Jan Sassmannshausen
 
-[Gliederung und Zeitleiste der Bibel — alle Sprachen](/bst/)
+[Alle Sprachen](/bst/){:.btn.btn-primary}
 
 # Download
 [PDF](/assets/pdfs/GliederungUndZeitleisteDerBibel.pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> Papierformat Legal (0.3 MB)  

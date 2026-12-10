@@ -21,7 +21,7 @@ sitemap: true
 翻訳者：ジョン ギブス  
 校正者：伊藤菜月
 
-[聖書の構造と時系列 — すべての言語](/bst/)
+[すべての言語](/bst/){:.btn.btn-primary}
 
 # Download
 [PDF](/assets/pdfs/聖書の構造と時系列.pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> 法定印刷サイズ (0.4 MB)  

@@ -21,7 +21,7 @@ Ho creato questa grafica per visualizzare sia la struttura della Bibbia, sia per
 Tradotto da Marie Dawod  
 Revisionato/Verificato da Ivan Ferrero
 
-[Struttura e linea cronologica della Bibbia — tutte le lingue](/bst/)
+[Tutte le lingue](/bst/){:.btn.btn-primary}
 
 # Download
 [PDF](/assets/pdfs/StrutturaELineaCronologicaDellaBibbia.pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> Formato Legal (0.3 MB)  

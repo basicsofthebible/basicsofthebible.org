@@ -21,7 +21,7 @@ sitemap: true
 Перевод: ИБН  
 Корректеровка: АВБ
 
-[Библейская структура и историческая линия — все языки](/bst/)
+[Все языки](/bst/){:.btn.btn-primary}
 
 # Download
 [PDF](/assets/pdfs/БиблейскаяСтруктураиИсторическаяЛиния.pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> юридический формат бумаги (0.3 MB)  

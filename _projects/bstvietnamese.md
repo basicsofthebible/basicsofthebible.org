@@ -20,7 +20,7 @@ Tôi đã tạo đồ họa này để hình dung cả cấu trúc của Kinh Th
 
 Được dịch bởi Hương Phạm
 
-[Cấu trúc và dòng thời gian Kinh Thánh — tất cả ngôn ngữ](/bst/)
+[Tất cả ngôn ngữ](/bst/){:.btn.btn-primary}
 
 # Download
 [PDF](/assets/pdfs/VietnameseBST.pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> Khổ giấy Legal (0.3 MB)  

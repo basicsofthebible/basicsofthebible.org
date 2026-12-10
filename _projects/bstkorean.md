@@ -21,7 +21,7 @@ sitemap: true
 번역: 김정우  
 교정자: 이은아
 
-[성경의 구조와 연대기 — 모든 언어](/bst/)
+[모든 언어](/bst/){:.btn.btn-primary}
 
 # Download
 [PDF](/assets/pdfs/성경의구조와%20연대기.pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> 리걸 (0.4 MB)  

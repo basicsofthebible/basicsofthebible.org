@@ -21,7 +21,7 @@ sitemap: true
 翻譯者: 洪嘉漢，劉思圓  
 校正者: 趙恬
 
-[聖經架構與時間表 — 所有語言](/bst/)
+[所有語言](/bst/){:.btn.btn-primary}
 
 # Download
 [PDF](../../assets/pdfs/聖經架構與時間表(繁體字).pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> 法定印刷尺寸 (0.4 MB)  

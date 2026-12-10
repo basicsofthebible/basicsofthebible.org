@@ -21,7 +21,7 @@ sitemap: true
 المترجم: مجهول   
 المدقق اللغوي: مجهول
 
-[بنية الكتاب المقدس والجدول الزمني — جميع اللغات](/bst/)
+[جميع اللغات](/bst/){:.btn.btn-primary}
 
 # Download
 [PDF](/assets/pdfs/الترتيبالزمنيوالهيكليالكتابالمقدس.pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> حجم الطباعة القانوني (0.7 MB)  

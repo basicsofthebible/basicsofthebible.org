@@ -21,7 +21,7 @@ Criei este gráfico como uma forma de visualizar tanto a estrutura da Bíblia qu
 Traduzido por Raul Alarcão Jr.  
 Revisado/Corrigido por Pedro Orlow
 
-[Estrutura bíblica e cronologia — todos os idiomas](/bst/)
+[Todos os idiomas](/bst/){:.btn.btn-primary}
 
 # Download
 [PDF](/assets/pdfs/EstruturaBiblicaECronologia.pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> Formato Legal (0.3 MB)  

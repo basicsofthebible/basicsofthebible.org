@@ -21,7 +21,7 @@ J'ai créé ce graphique pour visualiser à la fois la structure de la Bible et 
 Traduit par Libère Ndacayisaba  
 Editeur/Vérifié par Marie-Ange Eyoum
 
-[Structure biblique et chronologie — toutes les langues](/bst/)
+[Toutes les langues](/bst/){:.btn.btn-primary}
 
 # Download
 [PDF](/assets/pdfs/StructureBibliqueEtChronologie.pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> Format légal (0.3 MB)  

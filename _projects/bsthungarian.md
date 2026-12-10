@@ -20,7 +20,7 @@ Ezt a grafikát azért hoztam létre, hogy szemléletesen bemutassam a Biblia fe
 
 A fordító névtelen szeretne maradni
 
-[A Biblia szerkezete és időrendje — minden nyelven](/bst/)
+[Minden nyelven](/bst/){:.btn.btn-primary}
 
 # Download
 [PDF](/assets/pdfs/BibliaSzerkezeteEsIdorendje.pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> Legal méret (0.3 MB)  

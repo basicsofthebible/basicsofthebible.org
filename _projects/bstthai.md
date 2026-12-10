@@ -21,7 +21,7 @@ sitemap: true
 แปลโดย: OpenAI GPT-4  
 ผู้ตรวจทาน/ตรวจสอบโดย: เนตรทราย แฮนเดรน
 
-[โครงสร้างและช่วงเวลาในพระคัมภีร์ — ทุกภาษา](/bst/)
+[ทุกภาษา](/bst/){:.btn.btn-primary}
 
 # Download
 [PDF](/assets/pdfs/โครงสร้างและช่วงเวลาในพระคัมภีร์.pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> ขนาดการพิมพ์ตามกฎหมาย (1.4 MB)  

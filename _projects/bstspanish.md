@@ -21,7 +21,7 @@ Creé este gráfico como una forma de visualizar tanto la estructura de la Bibli
 Traducido por Aura Esterly  
 Corrector de pruebas por Clare Chung
 
-[Estructura bíblica y cronograma — todos los idiomas](/bst/)
+[Todos los idiomas](/bst/){:.btn.btn-primary}
 
 # Download
 [PDF](/assets/pdfs/EstructuraBiblicaYCronograma.pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> Tamaño Legal (0.3 MB)  

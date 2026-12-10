@@ -21,7 +21,7 @@ sitemap: true
 翻译者: 洪嘉汉，刘思圆  
 校正者: 赵恬
 
-[圣经架构与时间表 — 所有语言](/bst/)
+[所有语言](/bst/){:.btn.btn-primary}
 
 # Download
 [PDF](../../assets/pdfs/圣经架构与时间表(简化字).pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> 法定打印尺寸 (0.4 MB)  

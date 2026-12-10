@@ -21,7 +21,7 @@ sitemap: true
 翻译者: 洪嘉汉，刘思圆  
 校正者: 赵恬
 
-[圣经架构与时间表 — 所有语言](/bst/)
+[所有语言](/bst/){:.btn.btn-primary}
 
 # Download
 [PDF](/assets/pdfs/SimplifiedChinesePinyin.pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> Legal print size (0.4 MB)  

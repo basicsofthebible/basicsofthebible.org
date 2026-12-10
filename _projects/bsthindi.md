@@ -21,7 +21,7 @@ sitemap: true
 अनुवादक: OpenAI GPT-4  
 सुधारक: गुमनाम रहना चाहती हैं
 
-[बाइबल की संरचना और समयरेखा — सभी भाषाएँ](/bst/)
+[सभी भाषाएँ](/bst/){:.btn.btn-primary}
 
 # Download
 [PDF](/assets/pdfs/बाइबिलसंरचनाऔरसमयरेखा.pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> कानूनी प्रिंट आकार (0.5 MB)  

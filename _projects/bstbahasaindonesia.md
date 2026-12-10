@@ -21,7 +21,7 @@ Saya membuat grafik ini sebagai cara untuk memvisualisasikan baik struktur Alkit
 Diterjemahkan oleh: OpenAI GPT-4  
 Diperiksa oleh: Edwin Sutanto
 
-[Struktur dan Kronologi Alkitab — semua bahasa](/bst/)
+[Semua bahasa](/bst/){:.btn.btn-primary}
 
 # Download
 [PDF](/assets/pdfs/StrukturdanKronologiAlkitab_BahasaIndonesia.pdf){:.heading.flip-title} <span class="icon-file-pdf"></span> Ukuran cetak legal (0.4 MB)  

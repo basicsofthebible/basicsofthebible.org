@@ -10,6 +10,8 @@ redirect_from:
 
 # Permissions and reuse
 
+This page governs copyright, licensing, and reuse of the site's visual materials. For information about website analytics and visitor privacy, see the [Privacy Policy](/privacy-policy/).
+
 ## License
 
 Unless otherwise noted, original website content owned by Shawn Handran is licensed under [Creative Commons Attribution–NonCommercial–ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).

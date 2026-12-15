@@ -25,4 +25,4 @@ You can limit or prevent analytics tracking at any time:
 
 All downloadable PDFs, high-resolution images, and source files are static assets served via GitHub Pages. The PDFs and images themselves contain no tracking scripts.
 
-For copyright, attribution, and reuse terms covering the site's visual materials, see [Permissions and reuse](/PERMISSIONS/).
+For copyright, attribution, and reuse terms covering the site's visual materials, see [Permissions](/PERMISSIONS/).

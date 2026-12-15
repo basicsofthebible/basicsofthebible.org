@@ -75,8 +75,10 @@ menu:
 # Add links to the footer.
 # Typically you'll want to link to your cookie- or privacy policy (if appliable), etc..
 legal:
-  - title:             Permissions and exceptions
+  - title:             Permissions
     url:               /PERMISSIONS/
+  - title:             Privacy Policy
+    url:               /privacy-policy/
   # - title:             NOTICE
   #   url:               /NOTICE/
   # - title:             CHANGELOG
@@ -86,7 +88,7 @@ legal:
 copyright: >-
   Original content owned by Shawn Handran:
   [CC BY-NC-SA 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/),
-  unless otherwise noted. [Permissions and exceptions](/PERMISSIONS/).
+  unless otherwise noted.
   © Shawn Handran, 2010–
 
 # Format of the permalinks

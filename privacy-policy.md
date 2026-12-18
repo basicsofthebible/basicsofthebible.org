@@ -10,7 +10,7 @@ Basics of the Bible (`basicsofthebible.org`) is a free, non-commercial Christian
 
 ## Website Analytics
 
-This site uses **Google Analytics 4 (GA4)** solely to understand aggregate, non-identifying visitor traffic—such as which study guides and visual resources are most helpful, referring websites, general device types, and broad geographic regions; so we can improve the site's educational materials.
+This site uses **Google Analytics 4 (GA4)** solely to understand aggregate, non-identifying visitor traffic—such as which study guides and visual resources are most helpful, referring websites, general device types, and broad geographic regions; so I can improve the site's educational materials.
 
 Google Analytics uses standard browser cookies (such as `_ga`) to distinguish sessions and count repeat visits. We do not sell, rent, or share visitor data with advertisers or third parties.
 

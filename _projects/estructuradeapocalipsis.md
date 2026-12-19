@@ -22,9 +22,15 @@ Creé este gráfico para mostrar cómo se organizan las visiones y los interludi
 
 Incluye recuentos de referencias cruzadas basados en [datos de OpenBible.info](https://www.openbible.info/labs/cross-references/) y un esquema quiástico atribuido a Phillip Kayser, de [Biblical Blueprints](https://revelation.biblicalblueprints.com/home).
 
-Para examinar los mensajes de Apocalipsis 2–3, consulta [Las siete iglesias del Apocalipsis](/projects/las7iglesiasdelapocalipsis/). Para explorar el libro con más explicaciones visuales, consulta la presentación [Guía visual del Apocalipsis](/projects/guiavisualdelapocalipsis/). El PDF *La revelación de Jesucristo* contiene ambos gráficos. La presentación explicativa conserva algunos elementos en inglés.
+Para examinar los mensajes de Apocalipsis 2–3, consulta [Las siete iglesias del Apocalipsis](/projects/las7iglesiasdelapocalipsis/). El PDF *La revelación de Jesucristo* contiene ambos gráficos. La presentación explicativa conserva algunos elementos en inglés.
 
-[Read this page in English](/projects/structureofrevelation/){:.btn.btn-primary}
+<div class="explainer-callout" markdown="1">
+**Presentación visual — 138 diapositivas:** Explora ilustraciones, diagramas estructurales y visualizaciones de referencias cruzadas del Apocalipsis.
+
+[Ver Guía visual del Apocalipsis](/projects/guiavisualdelapocalipsis/){:.btn.btn-primary}
+</div>
+
+[Read this page in English](/projects/structureofrevelation/).
 
 ## Cómo leer el gráfico
 

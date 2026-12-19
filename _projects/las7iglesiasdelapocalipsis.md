@@ -24,7 +24,11 @@ También incluyo breves resúmenes de los marcos de interpretación y del simbol
 
 Para ver la organización de las visiones y los interludios, consulta [Estructura de Apocalipsis](/projects/estructuradeapocalipsis/). El PDF *La revelación de Jesucristo* reúne ambos gráficos en dos páginas. También puedes descargar las imágenes por separado y la presentación explicativa, que conserva algunos elementos en inglés.
 
-Para explorar el libro con más explicaciones visuales, consulta la presentación [Guía visual del Apocalipsis](/projects/guiavisualdelapocalipsis/).
+<div class="explainer-callout" markdown="1">
+**Presentación visual — 138 diapositivas:** Explora ilustraciones, diagramas estructurales y visualizaciones de referencias cruzadas del Apocalipsis.
+
+[Ver Guía visual del Apocalipsis](/projects/guiavisualdelapocalipsis/){:.btn.btn-primary}
+</div>
 
 [Read this page in English](/projects/7churchesofrevelation/).
 

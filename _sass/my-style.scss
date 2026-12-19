@@ -12,3 +12,16 @@
     margin: 1rem 0;
   }
 }
+
+.explainer-callout {
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem;
+  background-color: var(--gray-bg);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-color);
+  border-radius: .375rem;
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}

@@ -21,9 +21,15 @@ I created this graphic to show how Revelation’s visions and interludes fit tog
 
 The chart includes cross-reference counts based on [OpenBible.info data](https://www.openbible.info/labs/cross-references/) and a chiastic outline attributed to Phillip Kayser’s [Biblical Blueprints](https://revelation.biblicalblueprints.com/home).
 
-For a closer look at Revelation 2–3, see [The Seven Churches of Revelation](/projects/7churchesofrevelation/). For further visual explanations of the book of Revelation, see the [Revelation Explainer](/projects/revelationexplainer/) presentation. Both graphics and the accompanying presentation are available below.
+For a closer look at Revelation 2–3, see [The Seven Churches of Revelation](/projects/7churchesofrevelation/). Both graphics and the accompanying presentation are available below.
 
-[Ver esta página en español](/projects/estructuradeapocalipsis/){:.btn.btn-primary}
+<div class="explainer-callout" markdown="1">
+**Visual Presentation — 138 Slides:** Explore illustrations, structural diagrams, and cross-reference visualizations of the book of Revelation.
+
+[View Revelation Explainer](/projects/revelationexplainer/){:.btn.btn-primary}
+</div>
+
+[Ver esta página en español](/projects/estructuradeapocalipsis/).
 
 ## Understanding the graphic
 

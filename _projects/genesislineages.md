@@ -19,7 +19,7 @@ sitemap: true
 
 Genesis Lineages is an interactive visualization of the genealogy of the patriarchs recorded in Genesis, from Adam to Abraham.
 
-Originally developed as part of the [Interactive Timeline of Bible History](https://basicsofthebible.org/projects/interactivetimeline/) in 2007 and subsequently adapted as an interactive Tableau visualization in 2017, this edition is part of the 20th anniversary update.
+The original genealogy visualization, developed in 2007 as part of the [Interactive Timeline of Bible History](https://basicsofthebible.org/projects/interactivetimeline/), was created using an Excel stock high-low chart — not an ideal tool for visualizing genealogy, but a workable solution at the time. The [2017 Tableau Public visualization](https://public.tableau.com/views/GenealogyofthePatriarchsinGenesisfromAdamtoAbraham/PatriarchLineagesinGenesis) represented a significant improvement. ***Genesis Lineages*** recreates and extends the Tableau visualization as an interactive HTML resource for the 20th anniversary update.
 
 [Explore the interactive visualization](https://basicsofthebible.org/genesislineages/){:.btn.btn-primary}
 

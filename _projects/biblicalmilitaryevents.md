@@ -23,6 +23,8 @@ The map allows you to explore the locations of biblical military events, view se
 
 The development of this resource benefited greatly from the work of my friend Robert Rouse and his [Theographic Bible Metadata (Viz.Bible)](https://theographic.netlify.app/) project. The process began by exploring historical military events in [Wikidata](https://www.wikidata.org/) and looking for connections to biblical events and places recorded in Theographic. The process was then reversed, exploring biblical events in Theographic and looking for corresponding records in Wikidata. This cross-referencing helped identify events and evaluate the available geographic information.
 
+Biblical Military Events is also featured in the [Viz.Bible visualization gallery](https://viz.bible/biblical-military-events-gallery/).
+
 Not all biblical military events have identifiable locations, and some locations and dates remain uncertain. The map distinguishes approximate biblical locations and provides Scripture references and source information where available.
 
 [Explore the interactive map](/bme/){:.btn.btn-primary}

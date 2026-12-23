@@ -1,0 +1,173 @@
+/* ==========================================================================
+   Basics of the Bible — Canonical Design Tokens (bb-tokens.css)
+   Aligned with Jekyll Hydejack (basicsofthebible.org) & interactive prototypes.
+   Zero external fonts · Zero CDN dependencies · Portable light & dark themes.
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* ── Brand Identity (Standardized) ─────────────────────────────────────── */
+  --bb-theme-header: #193747;
+  --bb-accent: #336699;
+  --bb-accent-hover: #254d73;
+  --bb-accent-faded: rgba(51, 102, 153, 0.5);
+  --bb-accent-highlight: rgba(51, 102, 153, 0.1);
+  --bb-on-accent: #ffffff;
+  --bb-masthead-ink: #ffffff;
+  --bb-masthead-muted: #dae5ec;
+
+  /* ── Core UI Surfaces, Text & Borders (Light Mode Default) ─────────────── */
+  --bb-bg: #ffffff;
+  --bb-surface: #f8f9fa;
+  --bb-surface-subtle: rgba(0, 0, 0, 0.025);
+  --bb-text: #333333;
+  --bb-text-muted: #666666;
+  --bb-text-subtle: #777777;
+  --bb-border: #ebebeb;
+  --bb-border-strong: #777777;
+
+  /* Interactive & Focus States */
+  --bb-link: var(--bb-accent);
+  --bb-link-hover: var(--bb-accent-hover);
+  --bb-focus: var(--bb-accent);
+  --bb-hover: rgba(51, 102, 153, 0.07);
+  --bb-selected: rgba(51, 102, 153, 0.14);
+  --bb-shadow-sm: 0 1px 2px rgba(25, 55, 71, 0.08);
+  --bb-shadow-md: 0 4px 10px rgba(25, 55, 71, 0.14);
+  --bb-backdrop: rgba(25, 55, 71, 0.4);
+
+  /* ── Signature Red Tokens (Standardized) ─────────────────────────────────
+     --bb-red-fill:   Always #990000 in both light and dark modes.
+                      Pair with #ffffff (--bb-on-accent) for badges, pills,
+                      and solid color swatches.
+     --bb-red-accent: #990000 in light mode; #FF4545 in dark mode for bold
+                      text, markers, and graphic accents on dark surfaces. */
+  --bb-red-fill: #990000;
+  --bb-red-accent: #990000;
+
+  /* ── Typography (Hydejack Native System Stacks) ────────────────────────── */
+  --bb-font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans",
+    "Helvetica Neue", Arial, sans-serif;
+  --bb-font-mono: ui-monospace, Menlo, Monaco, "Cascadia Mono", "Segoe UI Mono",
+    "Roboto Mono", "Oxygen Mono", "Ubuntu Mono", "Source Code Pro", "Fira Mono",
+    "Droid Sans Mono", "Consolas", "Courier New", monospace;
+
+  --bb-font-size-base: 15px;
+  --bb-font-size-md: 16px;
+  --bb-font-size-lg: 17px;
+  --bb-line-height: 1.75;
+  --bb-line-height-ui: 1.45;
+  --bb-weight-normal: 400;
+  --bb-weight-bold: 700;
+  --bb-weight-heading: 900;
+
+  /* ── Shape, Spacing & Ergonomics ───────────────────────────────────────── */
+  --bb-radius: 0.5rem;
+  --bb-radius-control: 0.25rem;
+  --bb-space-xs: 0.25rem;
+  --bb-space-sm: 0.5rem;
+  --bb-space-md: 0.75rem;
+  --bb-space-lg: 1rem;
+  --bb-space-xl: 1.5rem;
+  --bb-touch-target: 44px;
+  --bb-content-width: 48rem;
+
+  /* ── Data & Visualization Palette (Recommended Defaults) ─────────────────
+     Canonical categorical colors from BST Interactive, BME, and TBE.
+     Individual projects may extend or override these tokens as needed. */
+  --bb-cat-history: #990000;        /* BST History books / primary narrative */
+  --bb-cat-poetry-letters: #446644; /* BST Poetry (OT) & Letters (NT) */
+  --bb-cat-prophecy: #003399;       /* BST Prophecy books */
+  --bb-cat-gold: #cc9933;           /* Timeline milestones & route traces */
+  --bb-cat-slate: #aabbcc;          /* Timeline structural spine (light) */
+  --bb-cat-neutral-dark: #374151;   /* Neutral period / structural marker */
+  --bb-cat-neutral-mid: #6b7280;    /* Secondary / contemporaneous marker */
+}
+
+/* ==========================================================================
+   Dark Mode — Explicit Manual Override ([data-theme="dark"] or .dark-mode)
+   Derived from Hydejack theme_color (#193747) at 1/8 saturation & 17.5%/22.5% L.
+   ========================================================================== */
+:root[data-theme="dark"],
+:root.dark-mode,
+body.dark-mode {
+  color-scheme: dark;
+
+  --bb-accent: #6ba3d6;
+  --bb-accent-hover: #9ac4ea;
+  --bb-accent-faded: rgba(107, 163, 214, 0.5);
+  --bb-accent-highlight: rgba(107, 163, 214, 0.14);
+
+  --bb-bg: #2a2d2f;
+  --bb-surface: #34383b;
+  --bb-surface-subtle: rgba(255, 255, 255, 0.033);
+  --bb-text: #cccccc;
+  --bb-text-muted: #b6b6b6;
+  --bb-text-subtle: rgba(255, 255, 255, 0.5);
+  --bb-border: #363a3d;
+  --bb-border-strong: #85898c;
+
+  --bb-link: #9ac4ea;
+  --bb-link-hover: #bad8f3;
+  --bb-focus: #9ac4ea;
+  --bb-hover: rgba(154, 196, 234, 0.1);
+  --bb-selected: rgba(154, 196, 234, 0.18);
+  --bb-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --bb-shadow-md: 0 6px 14px rgba(0, 0, 0, 0.45);
+  --bb-backdrop: rgba(16, 20, 22, 0.65);
+
+  /* Signature Red in Dark Mode */
+  --bb-red-fill: #990000;
+  --bb-red-accent: #FF4545;
+
+  /* Data & Visualization Dark Adaptations */
+  --bb-cat-gold: #d5ac56;
+  --bb-cat-slate: #4a5a6d;
+}
+
+/* ==========================================================================
+   Dark Mode — OS Preference Fallback (unless explicitly forced to light)
+   ========================================================================== */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not(.light-mode) {
+    color-scheme: dark;
+
+    --bb-accent: #6ba3d6;
+    --bb-accent-hover: #9ac4ea;
+    --bb-accent-faded: rgba(107, 163, 214, 0.5);
+    --bb-accent-highlight: rgba(107, 163, 214, 0.14);
+
+    --bb-bg: #2a2d2f;
+    --bb-surface: #34383b;
+    --bb-surface-subtle: rgba(255, 255, 255, 0.033);
+    --bb-text: #cccccc;
+    --bb-text-muted: #b6b6b6;
+    --bb-text-subtle: rgba(255, 255, 255, 0.5);
+    --bb-border: #363a3d;
+    --bb-border-strong: #85898c;
+
+    --bb-link: #9ac4ea;
+    --bb-link-hover: #bad8f3;
+    --bb-focus: #9ac4ea;
+    --bb-hover: rgba(154, 196, 234, 0.1);
+    --bb-selected: rgba(154, 196, 234, 0.18);
+    --bb-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+    --bb-shadow-md: 0 6px 14px rgba(0, 0, 0, 0.45);
+    --bb-backdrop: rgba(16, 20, 22, 0.65);
+
+    --bb-red-fill: #990000;
+    --bb-red-accent: #FF4545;
+
+    --bb-cat-gold: #d5ac56;
+    --bb-cat-slate: #4a5a6d;
+  }
+}
+
+/* Explicit Light Mode Override (beats OS dark preference) */
+:root[data-theme="light"],
+:root.light-mode,
+body.light-mode {
+  color-scheme: light;
+}

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Compare the recorded lifespans of the Genesis patriarchs from Adam through Abraham.">
+  <title>Genesis Lineages · Basics of the Bible</title>
+  <link rel="icon" href="./favicon.ico">
+  <script>
+    try {
+      const theme = localStorage.getItem("genesis_lineages_theme");
+      if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="./bb-tokens.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="masthead page-width">
+      <a class="site-home" href="//basicsofthebible.org/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/>
+          <path d="M9 21v-7h6v7"/>
+        </svg>
+        <span class="visually-hidden">Basics of the Bible</span>
+      </a>
+      <h1>Genesis Lineages</h1>
+      <nav class="site-actions" aria-label="Site navigation">
+        <button class="theme-toggle" type="button" id="theme-toggle" hidden>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+        </button>
+        <button class="about-button" type="button" id="about-button" aria-label="About" title="About" aria-haspopup="dialog" aria-controls="about-dialog" hidden>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M12 16v-4M12 8h.01"/>
+          </svg>
+        </button>
+        <a class="project-link" href="//basicsofthebible.org/projects/genesislineages/" aria-label="Genesis Lineages project page">Project</a>
+      </nav>
+    </div>
+  </header>
+
+  <dialog id="about-dialog" class="about-dialog" aria-labelledby="about-heading">
+    <header class="about-header">
+      <h2 id="about-heading">About Genesis Lineages</h2>
+      <form method="dialog">
+        <button class="about-close" type="submit" aria-label="Close About" title="Close About" autofocus>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="m6 6 12 12M18 6 6 18"/>
+          </svg>
+        </button>
+      </form>
+    </header>
+    <div class="about-content" tabindex="0" role="region" aria-labelledby="about-heading">
+      <p>Genesis Lineages is an interactive visualization of the genealogy of the patriarchs recorded in Genesis, from Adam to Abraham.</p>
+      <p>Originally developed as part of the <a href="https://basicsofthebible.org/projects/interactivetimeline/" target="_blank" rel="noopener noreferrer">Interactive Timeline of Bible History</a> in 2007 and subsequently adapted as an interactive Tableau visualization in 2017, this edition is part of the 20th anniversary update.</p>
+
+      <h3>Sources</h3>
+      <p>Genealogy and chronology data from the <a href="https://basicsofthebible.org/tbe/" target="_blank" rel="noopener noreferrer">Timeline of Biblical Events</a>, updated in 2025. The genealogy draws on Bible chronologies described in:</p>
+      <ul>
+        <li><cite>Halley’s Bible Handbook</cite></li>
+        <li><cite>The Ryrie Study Bible</cite></li>
+      </ul>
+      <p>Scripture quotations are from the <a href="https://worldenglish.bible/" target="_blank" rel="noopener noreferrer">World English Bible (WEB)</a>, public domain.</p>
+
+      <h3>Related resources</h3>
+      <ul>
+        <li><a href="https://basicsofthebible.org/projects/interactivetimeline/" target="_blank" rel="noopener noreferrer">Interactive Timeline of Bible History in Perspective of World History</a></li>
+        <li><a href="https://public.tableau.com/views/GenealogyofthePatriarchsinGenesisfromAdamtoAbraham/PatriarchLineagesinGenesis" target="_blank" rel="noopener noreferrer">Genealogy of the Patriarchs in Genesis from Adam to Abraham</a> (Tableau Public)</li>
+        <li><a href="https://basicsofthebible.org/projects/genesislineages/" target="_blank" rel="noopener noreferrer">Genesis Lineages project page</a></li>
+        <li><a href="https://github.com/basicsofthebible/resources/tree/main/docs/genesislineages" target="_blank" rel="noopener noreferrer">GitHub documentation</a></li>
+      </ul>
+
+      <p><svg class="about-cc" viewBox="-1 -1 26 26" fill="currentColor" aria-hidden="true" focusable="false"><use href="#cc-logo"/></svg> Shawn Handran. Original content licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>.</p>
+    </div>
+  </dialog>
+
+  <main class="page-width" id="main">
+    <p class="page-intro">Compare lifespans, generation by generation, from Adam through Abraham.</p>
+    <p id="load-status" class="status" role="status">Loading genealogy data…</p>
+    <noscript><p class="status">Enable JavaScript to display the charts and data table.</p></noscript>
+    <div id="genealogy" hidden>
+      <p class="visually-hidden" id="chart-keys">Use arrow keys to move by generation, Enter or Space to select, and Escape to clear.</p>
+      <section class="panel timeline-panel" aria-labelledby="timeline-heading">
+        <div class="panel-heading timeline-heading">
+          <h2 id="timeline-heading">Patriarch lifespans</h2>
+          <ul class="lineage-legend" aria-label="Lineage groups in all three charts">
+            <li data-lineage-group="adam-noah"><span aria-hidden="true"></span>Adam–Noah</li>
+            <li data-lineage-group="shem-abraham"><span aria-hidden="true"></span>Shem–Abraham</li>
+          </ul>
+        </div>
+        <div id="timeline" class="chart"></div>
+        <div class="timeline-key" aria-label="Lifespan markers">
+          <p class="birth-key"><span aria-hidden="true"></span>Birth of named son</p>
+          <p id="endpoint-note" class="endpoint-note" hidden><span aria-hidden="true"></span></p>
+        </div>
+      </section>
+
+      <div class="summary-grid">
+        <section class="panel" aria-labelledby="trend-heading">
+          <div class="panel-heading">
+            <h2 id="trend-heading">Lifespan by generation</h2>
+          </div>
+          <div id="trend" class="chart"></div>
+        </section>
+        <section class="panel" aria-labelledby="scatter-heading">
+          <div class="panel-heading">
+            <h2 id="scatter-heading">Years lived after the named son’s birth</h2>
+            <div class="bubble-key" id="bubble-key" hidden>
+              <span>Age at named son’s birth (years)</span>
+              <span class="bubble-samples" id="bubble-samples"></span>
+            </div>
+          </div>
+          <div id="scatter" class="chart"></div>
+          <p id="scatter-note" class="chart-note" hidden></p>
+        </section>
+      </div>
+
+      <details class="panel data-panel" id="exact-values" open>
+        <summary>
+          Exact values by patriarch
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <table aria-describedby="chart-keys">
+          <caption class="visually-hidden">Displayed chart values in years, in lineage order</caption>
+          <thead>
+            <tr><th scope="col">Patriarch</th><th scope="col">Years after Adam</th><th scope="col">Lifespan</th><th scope="col">Years after birth</th></tr>
+          </thead>
+          <tbody id="value-rows"></tbody>
+        </table>
+      </details>
+      <aside id="patriarch-details" class="patriarch-details" aria-labelledby="patriarch-name" hidden>
+        <header class="patriarch-details-header">
+          <h2 id="patriarch-name"></h2>
+          <div class="patriarch-details-actions">
+            <button id="patriarch-details-toggle" type="button" aria-controls="patriarch-details-content" aria-expanded="true" aria-label="Collapse details">
+              <span>Collapse</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <button id="patriarch-details-close" type="button" aria-label="Close details and clear selection">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg>
+            </button>
+          </div>
+        </header>
+        <div id="patriarch-details-content" class="patriarch-details-content" tabindex="0" role="region" aria-label="Genealogy and Scripture">
+          <p class="patriarch-metric-caption">Workbook chronology · years after Adam</p>
+          <dl id="patriarch-dates" class="patriarch-metrics"></dl>
+          <dl id="patriarch-lineage" class="patriarch-lineage"></dl>
+          <section id="patriarch-scripture" class="patriarch-scripture" aria-labelledby="patriarch-reference">
+            <div class="patriarch-scripture-heading">
+              <h3 id="patriarch-reference"></h3>
+              <span id="patriarch-attribution">World English Bible (WEB)</span>
+            </div>
+            <blockquote id="patriarch-quotation"></blockquote>
+          </section>
+        </div>
+      </aside>
+      <div class="chart-tooltip" id="chart-tooltip" aria-hidden="true" hidden></div>
+      <p class="visually-hidden" role="status" id="selection-status"></p>
+    </div>
+  </main>
+
+  <footer class="app-footer">
+    <div class="page-width footer-inner">
+      <p>
+        <svg viewBox="-1 -1 26 26" fill="currentColor" aria-hidden="true" focusable="false">
+  <path id="cc-logo" d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zm0 2.182c5.423 0 9.818 4.395 9.818 9.818 0 5.423-4.395 9.818-9.818 9.818-5.423 0-9.818-4.395-9.818-9.818 0-5.423 4.395-9.818 9.818-9.818zm-2.91 5.09c-2.455 0-4.363 1.908-4.363 4.728 0 2.82 1.908 4.727 4.363 4.727 1.83 0 3.23-1.037 3.82-2.51l-1.855-.872c-.327.927-1.09 1.472-1.965 1.472-1.363 0-2.345-1.145-2.345-2.817 0-1.673.982-2.818 2.345-2.818.873 0 1.637.545 1.964 1.472l1.854-.872c-.59-1.473-1.99-2.51-3.818-2.51zm6.545 0c-2.455 0-4.364 1.908-4.364 4.728 0 2.82 1.909 4.727 4.364 4.727 1.83 0 3.23-1.037 3.818-2.51l-1.854-.872c-.328.927-1.09 1.472-1.964 1.472-1.364 0-2.346-1.145-2.346-2.817 0-1.673.982-2.818 2.346-2.818.873 0 1.636.545 1.963 1.472l1.855-.872c-.59-1.473-1.99-2.51-3.818-2.51z"/>
+</svg>
+        <span id="footer-year"></span> Shawn Handran
+      </p>
+      <a href="//basicsofthebible.org/">basicsofthebible.org</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,5 +1,21 @@
 'use strict';
 
+function trackEvent(name, params = {}) {
+    if (typeof window.gtag !== 'function') return;
+    try {
+        window.gtag('event', name, params);
+    } catch {}
+}
+
+document.addEventListener('click', event => {
+    const link = event.target?.closest?.('a[href]');
+    if (!link) return;
+    const href = link.getAttribute('href') || '';
+    if (!href || href.startsWith('#')) return;
+    const target = link.id || link.textContent.trim().slice(0, 40) || href;
+    trackEvent('bme_outbound_click', {target});
+});
+
 const LAYERS = {
     approve: {label: 'Biblical event locations', dot: 'approve',
         description: 'Reviewed localities associated with events in the biblical inventory.'},
@@ -226,6 +242,29 @@ async function initializeMap() {
             referrerPolicy: 'strict-origin-when-cross-origin'})
     ]));
     baseLayers[BASEMAPS[0][0]].addTo(map);
+    map.on('baselayerchange', event => {
+        trackEvent('bme_basemap_change', {basemap: event.name});
+    });
+    map.on('popupopen', event => {
+        const src = event.popup?._source;
+        const opts = src?.options || {};
+        const battle = opts.title || event.popup?.getElement?.()?.querySelector('h2, h3, strong')?.textContent?.trim() || 'battle';
+        const category = opts.approvalDisposition || (opts.inventoryEventId ? 'biblical' : 'historical');
+        trackEvent('bme_battle_select', {battle, category});
+    });
+    map.on('overlayadd overlayremove', event => {
+        trackEvent('bme_filter_change', {
+            filter: 'layer',
+            value: event.name,
+            state: event.type === 'overlayadd' ? 'on' : 'off'
+        });
+    });
+    document.getElementById('historical-scope')?.addEventListener('change', event => {
+        trackEvent('bme_filter_change', {filter: 'scope', value: event.target.value});
+    });
+    document.getElementById('historical-period')?.addEventListener('change', event => {
+        trackEvent('bme_filter_change', {filter: 'period', value: event.target.value});
+    });
 
     const groups = Object.fromEntries(CANONICAL_LAYERS.map(key => [key, L.featureGroup().addTo(map)]));
     const biblicalCluster = clusterGroup(38, 34, 'battle-cluster').addTo(map);

@@ -4,6 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <link rel="icon" href="./favicon.ico">
+  <script>
+    (function () {
+      var h = location.hostname;
+      if (location.protocol === "file:" || !h || h === "localhost" || h === "127.0.0.1" || h === "[::1]") return;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag("js", new Date());
+      window.gtag("config", "G-EXW33YYNJZ");
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=G-EXW33YYNJZ";
+      document.head.appendChild(s);
+    })();
+  </script>
   <title>Biblical Military Events</title>
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="vendor/markercluster/MarkerCluster.css">

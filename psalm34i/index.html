@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Explore Psalm 34 line by line in Hebrew (WLC) and English (BSB) with interactive acrostic highlights, interlinear glosses, and TBESH lexicon details.">
+  <title>Psalm 34 Interactive · Basics of the Bible</title>
+  <link rel="icon" href="./favicon.ico">
+  <script>
+    try {
+      const theme = localStorage.getItem("bb_acrostic_theme");
+      if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="./bb-tokens.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="masthead page-width">
+      <a class="site-home" href="//basicsofthebible.org/" aria-label="Basics of the Bible home" title="Basics of the Bible home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/>
+          <path d="M9 21v-7h6v7"/>
+        </svg>
+        <span class="visually-hidden">Basics of the Bible</span>
+      </a>
+      <h1 id="page-title">Psalm 34</h1>
+      <nav class="site-actions" aria-label="Site navigation">
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to dark mode" hidden>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+        <button class="about-button" type="button" id="about-button" aria-label="About" title="About" aria-haspopup="dialog" aria-controls="about-dialog" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M12 16v-4M12 8h.01"/>
+          </svg>
+        </button>
+        <a class="project-link" id="project-link" href="//basicsofthebible.org/projects/psalm34/" aria-label="Psalm 34 project page">Project</a>
+      </nav>
+    </div>
+  </header>
+
+  <dialog id="about-dialog" class="about-dialog" aria-labelledby="about-heading">
+    <header class="about-header">
+      <h2 id="about-heading">About Psalm 34 Interactive</h2>
+      <form method="dialog">
+        <button class="about-close" type="submit" aria-label="Close About" title="Close About" autofocus>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="m6 6 12 12M18 6 6 18"/>
+          </svg>
+        </button>
+      </form>
+    </header>
+    <div class="about-content" tabindex="0" role="region" aria-labelledby="about-heading">
+      <p id="about-summary"><strong>Psalm 34 Interactive</strong> places the Hebrew text of Psalm 34 alongside English so readers can explore its alphabetic acrostic structure, word-level alignments, and Hebrew lexicon entries.</p>
+      <h3 id="about-pattern-heading">Acrostic notes</h3>
+      <p id="about-pattern-note">Each poetic verse begins with a successive letter of the Hebrew alphabet.</p>
+      <h3>How to use</h3>
+      <ul>
+        <li><strong>Hover or focus</strong> any Hebrew or English word to highlight its counterpart and preview its transliteration and literal gloss.</li>
+        <li><strong>Click or tap</strong> any word to pin the lexicon popover with its <em>TBESH</em> definition, prefix/root/suffix <em>dStrong</em> breakdown, and morphology code.</li>
+        <li id="about-lang-hint">Use the toolbar to toggle visual highlight layers, display an optional parallel translation, or switch between vowels-only Hebrew (default) and full cantillation marks.</li>
+      </ul>
+      <h3>Related resources</h3>
+      <ul>
+        <li id="about-static-chart-item"><a id="about-static-chart-link" href="https://basicsofthebible.org/projects/psalm34/" target="_blank" rel="noopener noreferrer">Psalm 34 static chart &amp; PDF</a></li>
+        <li><a href="https://basicsofthebible.org/" target="_blank" rel="noopener noreferrer">Basics of the Bible</a></li>
+      </ul>
+      <p class="about-license">
+        <button type="button" class="inline-dialog-link" id="open-attributions-from-about">View full sources &amp; attributions</button>
+      </p>
+    </div>
+  </dialog>
+
+  <dialog id="attributions-dialog" class="about-dialog" aria-labelledby="attributions-heading">
+    <header class="about-header">
+      <h2 id="attributions-heading">Sources &amp; Attributions</h2>
+      <form method="dialog">
+        <button class="about-close" type="submit" aria-label="Close Attributions" title="Close Attributions" autofocus>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="m6 6 12 12M18 6 6 18"/>
+          </svg>
+        </button>
+      </form>
+    </header>
+    <div class="about-content" tabindex="0" role="region" aria-labelledby="attributions-heading">
+      <h3>Hebrew text &amp; lexical data</h3>
+      <ul>
+        <li><strong>Westminster Leningrad Codex (WLC):</strong> Public Domain.</li>
+        <li><strong>STEPBible <em>TAHOT</em> &amp; <em>TBESH</em>:</strong> Word-level Hebrew morphology, interlinear glosses, and lexicon definitions from <a href="https://www.stepbible.org/" target="_blank" rel="noopener noreferrer">STEPBible.org</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</li>
+      </ul>
+      <h3>Bible translations included in this passage</h3>
+      <ul id="attributions-translations" class="attributions-list"></ul>
+      <p class="about-license">
+        <svg class="cc-icon" viewBox="-1 -1 26 26" fill="currentColor" aria-hidden="true" focusable="false">
+          <path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zm0 2.182c5.423 0 9.818 4.395 9.818 9.818 0 5.423-4.395 9.818-9.818 9.818-5.423 0-9.818-4.395-9.818-9.818 0-5.423 4.395-9.818 9.818-9.818zm-2.91 5.09c-2.455 0-4.363 1.908-4.363 4.728 0 2.82 1.908 4.727 4.363 4.727 1.83 0 3.23-1.037 3.82-2.51l-1.855-.872c-.327.927-1.09 1.472-1.965 1.472-1.363 0-2.345-1.145-2.345-2.817 0-1.673.982-2.818 2.345-2.818.873 0 1.637.545 1.964 1.472l1.854-.872c-.59-1.473-1.99-2.51-3.818-2.51zm6.545 0c-2.455 0-4.364 1.908-4.364 4.728 0 2.82 1.909 4.727 4.364 4.727 1.83 0 3.23-1.037 3.818-2.51l-1.854-.872c-.328.927-1.09 1.472-1.964 1.472-1.364 0-2.346-1.145-2.346-2.817 0-1.673.982-2.818 2.346-2.818.873 0 1.636.545 1.963 1.472l1.855-.872c-.59-1.473-1.99-2.51-3.818-2.51z"/>
+        </svg>
+        Original design &amp; annotations by Shawn Handran (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>).
+      </p>
+    </div>
+  </dialog>
+
+  <div class="controls-bar" id="controls-bar" hidden>
+    <div class="controls-inner page-width">
+      <div class="primary-toggles" role="group" aria-label="Visual display controls">
+        <button type="button" class="toolbar-icon-btn" id="highlights-toggle" aria-pressed="true" aria-label="Toggle highlights" title="Toggle highlights">
+          <svg class="color-key-icon" width="24" height="7" viewBox="0 0 24 7" aria-hidden="true" focusable="false">
+            <rect x="0" y="0" width="7" height="7" rx="1.5" fill="#990000"/>
+            <rect x="8.5" y="0" width="7" height="7" rx="1.5" fill="#446644"/>
+            <rect x="17" y="0" width="7" height="7" rx="1.5" fill="#003399"/>
+          </svg>
+        </button>
+        <div class="lang-controls" id="lang-controls">
+          <label class="lang-select-wrap" for="lang-select">
+            <svg class="lang-globe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+              <path d="M2 12h20"/>
+            </svg>
+            <span class="visually-hidden">Second language</span>
+            <select id="lang-select" class="lang-select" aria-label="Second language">
+              <option value="off">Off</option>
+            </select>
+          </label>
+          <div class="zh-toggles" id="zh-toggles" role="group" aria-label="Chinese script and deity options" hidden>
+            <button type="button" class="glyph-toggle" id="zh-script-toggle" aria-label="Switch to Traditional Chinese" title="Simplified (简) / Traditional (繁)">简</button>
+            <button type="button" class="glyph-toggle" id="zh-deity-toggle" aria-label="Switch deity term to 上帝" title="Deity term: 神 / 上帝">神</button>
+          </div>
+        </div>
+        <button type="button" class="toolbar-icon-btn" id="cantillation-toggle" aria-pressed="false" aria-label="Toggle Hebrew cantillation marks" title="Toggle Hebrew cantillation marks">
+          <svg class="cantillation-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <text x="12" y="15" text-anchor="middle" font-family='"SBL Hebrew", "Ezra SIL", "Times New Roman", Georgia, serif' font-size="18" font-weight="600" fill="currentColor" stroke="none">א</text>
+            <g class="cant-accent">
+              <path d="M8.5 22c.7-2.6 6.3-2.6 7 0"/>
+              <path d="M12 17.8V20"/>
+            </g>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main class="page-width app-main" id="main">
+    <p class="page-intro" id="page-subtitle">Interactive Hebrew Acrostic &amp; English Parallel — hover or tap any word to explore alignment and lexicon details.</p>
+    <p id="load-status" class="status-message" role="status">Loading passage data…</p>
+    <noscript><p class="status-message">Enable JavaScript to view the interactive Hebrew acrostic.</p></noscript>
+
+    <div id="acrostic-app" hidden>
+      <section id="superscription" class="superscription-band" aria-label="Psalm superscription" hidden></section>
+
+      <div id="color-key" class="color-key" aria-label="Color key" hidden></div>
+
+      <section class="acrostic-section" aria-label="Hebrew acrostic verses">
+        <div class="grid-header" aria-hidden="true">
+          <span class="col-head col-head-letter">Letter</span>
+          <span class="col-head col-head-he">Hebrew (WLC)</span>
+          <span class="col-head col-head-en" id="col-head-en">English (BSB)</span>
+        </div>
+        <p id="mobile-version-caption" class="mobile-version-caption" hidden></p>
+        <ol id="acrostic-list" class="acrostic-list"></ol>
+      </section>
+
+      <section id="structural-notes" class="structural-notes" aria-label="Acrostic structural notes" hidden></section>
+    </div>
+  </main>
+
+  <!-- Compact hover/focus interlinear tooltip -->
+  <div id="word-tooltip" class="word-tooltip" role="tooltip" hidden>
+    <span class="tooltip-translit" id="tooltip-translit"></span>
+    <span class="tooltip-gloss" id="tooltip-gloss"></span>
+  </div>
+
+  <!-- Click-to-pin TBESH lexicon popover -->
+  <div id="popover-backdrop" class="popover-backdrop" hidden></div>
+  <aside id="lexicon-popover" class="lexicon-popover" role="dialog" aria-modal="false" aria-labelledby="popover-hebrew" hidden>
+    <div class="popover-handle" id="popover-handle" aria-hidden="true"><span></span></div>
+    <header class="popover-header">
+      <div class="popover-title-group">
+        <span id="popover-hebrew" class="popover-hebrew" lang="he" dir="rtl"></span>
+        <span id="popover-translit" class="popover-translit"></span>
+      </div>
+      <button type="button" id="popover-close" class="popover-close" aria-label="Close lexicon details" title="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="m6 6 12 12M18 6 6 18"/>
+        </svg>
+      </button>
+    </header>
+    <div id="popover-body" class="popover-body" tabindex="0"></div>
+  </aside>
+
+  <footer class="app-footer">
+    <div class="page-width footer-inner">
+      <p>
+        <span>Shawn Handran</span>
+        <svg class="cc-icon" viewBox="-1 -1 26 26" fill="currentColor" aria-hidden="true" focusable="false">
+          <path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zm0 2.182c5.423 0 9.818 4.395 9.818 9.818 0 5.423-4.395 9.818-9.818 9.818-5.423 0-9.818-4.395-9.818-9.818 0-5.423 4.395-9.818 9.818-9.818zm-2.91 5.09c-2.455 0-4.363 1.908-4.363 4.728 0 2.82 1.908 4.727 4.363 4.727 1.83 0 3.23-1.037 3.82-2.51l-1.855-.872c-.327.927-1.09 1.472-1.965 1.472-1.363 0-2.345-1.145-2.345-2.817 0-1.673.982-2.818 2.345-2.818.873 0 1.637.545 1.964 1.472l1.854-.872c-.59-1.473-1.99-2.51-3.818-2.51zm6.545 0c-2.455 0-4.364 1.908-4.364 4.728 0 2.82 1.909 4.727 4.364 4.727 1.83 0 3.23-1.037 3.818-2.51l-1.854-.872c-.328.927-1.09 1.472-1.964 1.472-1.364 0-2.346-1.145-2.346-2.817 0-1.673.982-2.818 2.346-2.818.873 0 1.636.545 1.963 1.472l1.855-.872c-.59-1.473-1.99-2.51-3.818-2.51z"/>
+        </svg>
+        <span id="footer-year"></span>
+        <span>&bull;</span>
+        <a href="//basicsofthebible.org/">basicsofthebible.org</a>
+        <span>&bull;</span>
+        <button type="button" class="footer-attr-btn" id="attributions-button" aria-haspopup="dialog" aria-controls="attributions-dialog">Attributions</button>
+      </p>
+      <p class="footer-sources" id="footer-sources">WLC &middot; BSB &middot; STEPBible TAHOT &amp; TBESH (CC BY 4.0) &mdash; see Attributions</p>
+    </div>
+  </footer>
+</body>
+</html>

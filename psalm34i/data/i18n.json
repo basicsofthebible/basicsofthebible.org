@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "languages": {
+    "en": {
+      "intro": "Interactive Hebrew Acrostic & English Parallel — hover or tap any word to explore alignment and lexicon details.",
+      "superscription": "SUPERSCRIPTION",
+      "legend_initial": "Acrostic initial",
+      "legend_opening": "Opening word pair",
+      "legend_yahweh": "Yahweh / LORD",
+      "badge_omitted": "OMITTED",
+      "badge_extra": "EXTRA"
+    },
+    "es": {
+      "intro": "Acróstico hebreo interactivo con paralelo — pasa el cursor o toca cualquier palabra para explorar la alineación y el léxico.",
+      "superscription": "SOBRESCRIPCIÓN",
+      "legend_initial": "Letra inicial acróstica",
+      "legend_opening": "Palabra inicial paralela",
+      "legend_yahweh": "Yahveh / Jehová",
+      "badge_omitted": "OMITIDA",
+      "badge_extra": "ADICIONAL"
+    },
+    "zh-Hans": {
+      "intro": "希伯来文离合诗互动对照——悬停或点击任意词语，查看词对词对应与原文字典解析。",
+      "superscription": "诗题",
+      "legend_initial": "离合诗首字母",
+      "legend_opening": "对应首词",
+      "legend_yahweh": "耶和华",
+      "badge_omitted": "省略",
+      "badge_extra": "附加"
+    },
+    "zh-Hant": {
+      "intro": "希伯來文離合詩互動對照——懸停或點擊任意詞語，查看詞對詞對應與原文字典解析。",
+      "superscription": "詩題",
+      "legend_initial": "離合詩首字母",
+      "legend_opening": "對應首詞",
+      "legend_yahweh": "耶和華",
+      "badge_omitted": "省略",
+      "badge_extra": "附加"
+    },
+    "ar": {
+      "intro": "نص أبجدي عبري تفاعلي مع ترجمة موازية — مرّر المؤشر أو انقر على أي كلمة لاستكشاف التوافق والمعجم.",
+      "superscription": "العنوان",
+      "legend_initial": "الحرف الأبجدي الافتتاحي",
+      "legend_opening": "الكلمة الافتتاحية المقابلة",
+      "legend_yahweh": "الرب / يهوه",
+      "badge_omitted": "محذوف",
+      "badge_extra": "إضافي"
+    },
+    "hi": {
+      "intro": "इंटरैक्टिव इब्रानी वर्णमाला काव्य एवं समानांतर अनुवाद — शब्द-संरेखण और शब्दकोश विवरण देखने के लिए किसी भी शब्द पर होवर या टैप करें।",
+      "superscription": "शीर्षक",
+      "legend_initial": "वर्णमाला का प्रथम अक्षर",
+      "legend_opening": "आरंभिक शब्द युग्म",
+      "legend_yahweh": "यहोवा / याहवेह",
+      "badge_omitted": "लुप्त",
+      "badge_extra": "अतिरिक्त"
+    },
+    "pt": {
+      "intro": "Acróstico hebraico interativo com paralelo — passe o cursor ou toque em qualquer palavra para explorar o alinhamento e o léxico.",
+      "superscription": "SOBRESCRIÇÃO",
+      "legend_initial": "Letra inicial acróstica",
+      "legend_opening": "Palavra inicial correspondente",
+      "legend_yahweh": "SENHOR / Javé",
+      "badge_omitted": "OMITIDA",
+      "badge_extra": "EXTRA"
+    },
+    "fr": {
+      "intro": "Acrostiche hébreu interactif en parallèle — survolez ou touchez un mot pour explorer l’alignement et le lexique.",
+      "superscription": "SUSCRIPTION",
+      "legend_initial": "Lettre initiale acrostiche",
+      "legend_opening": "Mot d’ouverture correspondant",
+      "legend_yahweh": "L’Éternel / Yahvé",
+      "badge_omitted": "OMISE",
+      "badge_extra": "AJOUTÉE"
+    },
+    "ru": {
+      "intro": "Интерактивный древнееврейский акростих с параллельным переводом — наведите курсор или нажмите на любое слово для просмотра соответствий и словаря.",
+      "superscription": "НАДПИСАНИЕ",
+      "legend_initial": "Начальная буква акростиха",
+      "legend_opening": "Начальное слово пары",
+      "legend_yahweh": "Господь / Яхве",
+      "badge_omitted": "ПРОПУЩЕНА",
+      "badge_extra": "ДОПОЛНИТ."
+    },
+    "ko": {
+      "intro": "인터랙티브 히브리어 알파벳 시가 대조 — 단어를 가리키거나 탭하여 대응 관계와 원어 사전을 살펴보세요.",
+      "superscription": "표제",
+      "legend_initial": "알파벳 첫 글자",
+      "legend_opening": "대응 첫 단어",
+      "legend_yahweh": "여호와",
+      "badge_omitted": "생략됨",
+      "badge_extra": "추가"
+    },
+    "de": {
+      "intro": "Interaktives hebräisches Akrostichon im Paralleltext — fahren Sie über ein Wort oder tippen Sie darauf, um Zuordnung und Lexikon anzuzeigen.",
+      "superscription": "ÜBERSCHRIFT",
+      "legend_initial": "Akrostichon-Anfangsbuchstabe",
+      "legend_opening": "Entsprechendes Anfangswort",
+      "legend_yahweh": "HERR / Jahwe",
+      "badge_omitted": "AUSGELASSEN",
+      "badge_extra": "ZUSÄTZLICH"
+    }
+  }
+}

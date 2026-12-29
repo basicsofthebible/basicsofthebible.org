@@ -19,7 +19,10 @@
   --hl-initial: #336699;
   --hl-opening: var(--bb-red-accent);
   --hl-pattern: #446644;
-  --hl-pattern-bg: rgba(68, 102, 68, 0.1);
+  --hl-pattern-bg: #d2e7d2;
+  --hl-pattern-border: #446644;
+  --hl-pattern-ink: #2f4f2f;
+  --hl-pattern-meta: #3b5b3b;
   --hl-divine: var(--bb-purple-accent);
   --hl-divine-bg: rgba(128, 54, 149, 0.09);
 
@@ -44,7 +47,10 @@
   --hl-initial: #6795c2;
   --hl-opening: var(--bb-red-accent); /* #FF4545 from bb-tokens.css */
   --hl-pattern: #73b873;
-  --hl-pattern-bg: rgba(115, 184, 115, 0.15);
+  --hl-pattern-bg: #273a29;
+  --hl-pattern-border: #7fb382;
+  --hl-pattern-ink: #a8e0ad;
+  --hl-pattern-meta: #d4e8d6;
   --hl-divine: var(--bb-purple-accent); /* #c68de0 from bb-tokens.css */
   --hl-divine-bg: rgba(198, 141, 224, 0.14);
 
@@ -797,11 +803,16 @@ html:has(.about-dialog:modal) { overflow: hidden; scrollbar-gutter: stable; }
 
 #acrostic-app[data-hl-pattern="true"] .acrostic-row.is-pattern .letter-cell {
   background: var(--hl-pattern-bg);
+  border: 1.25px solid var(--hl-pattern-border);
   border-radius: var(--bb-radius-control);
-  padding: 0.25rem 0.2rem;
+  padding: 0.25rem 0.3rem;
 }
 #acrostic-app[data-hl-pattern="true"] .acrostic-row.is-pattern .letter-glyph {
-  color: var(--hl-pattern);
+  color: var(--hl-pattern-ink);
+}
+#acrostic-app[data-hl-pattern="true"] .acrostic-row.is-pattern .letter-name,
+#acrostic-app[data-hl-pattern="true"] .acrostic-row.is-pattern .verse-badge {
+  color: var(--hl-pattern-meta);
 }
 
 /* ── Compact Interlinear Tooltip ─────────────────────────────────────────── */
@@ -1047,6 +1058,9 @@ html:has(.about-dialog:modal) { overflow: hidden; scrollbar-gutter: stable; }
     gap: 0.5rem;
     padding-bottom: 0.25rem;
     border-bottom: 1px dashed var(--bb-border);
+  }
+  #acrostic-app[data-hl-pattern="true"] .acrostic-row.is-pattern .letter-cell {
+    padding: 0.3rem 0.5rem;
   }
   .letter-glyph { font-size: 1.5rem; }
   .verse-badge { margin-inline-start: auto; }

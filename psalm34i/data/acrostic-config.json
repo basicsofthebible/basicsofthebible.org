@@ -35,7 +35,9 @@
           "fr": "Omise dans le Psaume 34 (comme dans le Psaume 25).",
           "ru": "Пропущена в Псалме 33/34 (как и в Псалме 24/25).",
           "ko": "시편 34편에서 생략됨 (시편 25편과 동일).",
-          "de": "In Psalm 34 ausgelassen (wie in Psalm 25)."
+          "de": "In Psalm 34 ausgelassen (wie in Psalm 25).",
+          "id": "Dihilangkan dalam Mazmur 34 (seperti dalam Mazmur 25).",
+          "ja": "詩篇34篇では省略されています（詩篇25篇と同様）。"
         }
       },
       { "letter": "ז", "name": "Zayin", "he_verse": 7, "en_verse": 6, "opening_he_word_id": "Ps.34.7.1" },
@@ -72,7 +74,9 @@
           "fr": "Verset final en Pé ; avec Alef (v. 1) et Lamed (v. 11), il forme אָלַף ('alaph, « apprendre »).",
           "ru": "Заключительный стих на Пей; вместе с Алеф (ст. 1) и Ламед (ст. 11) образует слово אָלַף ('alaph — «учить / учиться»).",
           "ko": "결론 페(פ) 절; 첫 글자 알레프(1절)와 가운데 라메드(11절)와 합쳐 히브리어 אָלַף('alaph, '배우다/가르치다')를 이룹니다.",
-          "de": "Abschließender Pe-Vers; bildet zusammen mit Alef (V. 1) und Lamed (V. 11) das hebräische Wort אָלַף ('alaph, „lernen / lehren“)."
+          "de": "Abschließender Pe-Vers; bildet zusammen mit Alef (V. 1) und Lamed (V. 11) das hebräische Wort אָלַף ('alaph, „lernen / lehren“).",
+          "id": "Ayat penutup Pe (פ); bersama Alef (ay. 1) dan Lamed (ay. 11) membentuk kata Ibrani אָלַף ('alaph, “belajar / mengajar”).",
+          "ja": "結びのペー（פ）節。冒頭のアレフ（1節）と中央のラメド（11節）と合わせてヘブライ語 אָלַף（'alaph、「学ぶ／教える」）を綴ります。"
         }
       }
     ]
@@ -117,7 +121,9 @@
         "fr": "Structure acrostiche et motif אָלַף ('alaph)",
         "ru": "Структура акростиха и узор אָלַף ('alaph)",
         "ko": "알파벳 시편 구조와 אָלַף('alaph) 패턴",
-        "de": "Akrostichon-Struktur und das אָלַף-Muster ('alaph)"
+        "de": "Akrostichon-Struktur und das אָלַף-Muster ('alaph)",
+        "id": "Struktur Akrostik & Pola אָלַף ('alaph)",
+        "ja": "アクロスティック構造と אָלַף（'alaph）の仕組み"
       },
       "body": {
         "en": "Like Psalm 25, Psalm 34 omits the letter vav (ו) and adds a concluding pe (פ) verse after tav (ת). Together, the first (alef, א), middle (lamed, ל, v. 11), and concluding (pe, פ, v. 22) letters spell the Hebrew word אָלַף ('alaph), meaning \"to learn\" or \"to teach\"—echoing the psalm's central invitation, \"Come, children, listen to me; I will teach you the fear of the LORD\" (v. 11).",
@@ -130,7 +136,9 @@
         "fr": "Comme le Psaume 25, le Psaume 34 omet la lettre vav (ו) et ajoute un verset final en pé (פ) après tav (ת). Ensemble, la première lettre (alef, א), la lettre centrale (lamed, ל, v. 11) et la dernière (pé, פ, v. 22) forment le mot hébreu אָלַף ('alaph), qui signifie « apprendre » ou « enseigner », en écho à l’invitation centrale du psaume : « Venez, mes fils, écoutez-moi ! Je vous enseignerai la crainte de l’Éternel » (v. 11).",
         "ru": "Как и в Псалме 24/25, в Псалме 33/34 пропущена буква вав (ו), а после тав (ת) добавлен заключительный стих на пей (פ). Вместе первая (алеф, א), средняя (ламед, ל, ст. 11) и последняя (пей, פ, ст. 22) буквы складываются в древнееврейское слово אָלַף ('alaph) — «учиться» или «учить», перекликаясь с центральным призывом псалма: «Придите, дети, послушайте меня: страху Господню научу вас» (ст. 11).",
         "ko": "시편 25편과 마찬가지로 시편 34편은 바브(ו)를 생략하고 타브(ת) 뒤에 페(פ)로 시작하는 결론 절을 덧붙입니다. 첫 글자(알레프, א), 가운데 글자(라메드, ל, 11절), 마지막 글자(페, פ, 22절)가 합쳐져 '배우다' 또는 '가르치다'를 뜻하는 히브리어 אָלַף('alaph)를 이루며, 이는 \"너희 소자들아 와서 내게 들으라 내가 여호와를 경외함을 너희에게 가르치리로다\"(11절)라는 중심 초청과 맞닿아 있습니다.",
-        "de": "Wie Psalm 25 lässt Psalm 34 den Buchstaben Waw (ו) aus und fügt nach Taw (ת) einen abschließenden Pe-Vers (פ) an. Zusammen bilden der erste (Alef, א), mittlere (Lamed, ל, V. 11) und letzte (Pe, פ, V. 22) Buchstabe das hebräische Wort אָלַף ('alaph) für „lernen“ oder „lehren“ – passend zur zentralen Einladung des Psalms: „Kommt her, Kinder, höret mir zu; ich will euch die Furcht des HERRN lehren“ (V. 11)."
+        "de": "Wie Psalm 25 lässt Psalm 34 den Buchstaben Waw (ו) aus und fügt nach Taw (ת) einen abschließenden Pe-Vers (פ) an. Zusammen bilden der erste (Alef, א), mittlere (Lamed, ל, V. 11) und letzte (Pe, פ, V. 22) Buchstabe das hebräische Wort אָלַף ('alaph) für „lernen“ oder „lehren“ – passend zur zentralen Einladung des Psalms: „Kommt her, Kinder, höret mir zu; ich will euch die Furcht des HERRN lehren“ (V. 11).",
+        "id": "Seperti Mazmur 25, Mazmur 34 menghilangkan huruf vav (ו) dan menambahkan ayat penutup pe (פ) setelah tav (ת). Bersama-sama, huruf pertama (alef, א), tengah (lamed, ל, ay. 11), dan penutup (pe, פ, ay. 22) mengeja kata Ibrani אָלַף ('alaph) yang berarti \"belajar\" atau \"mengajar\"—menggemakan ajakan utama mazmur ini: \"Datanglah, anak-anak, dengarkan aku; aku akan mengajarimu takut akan TUHAN\" (ay. 11).",
+        "ja": "詩篇25篇と同様に、詩篇34篇では文字ワウ（ו）が省かれ、末字タウ（ת）の後にペー（פ）で始まる結びの節が加えられています。冒頭（アレフ、א）、中央（ラメド、ל、11節）、結び（ペー、פ、22節）の3文字を合わせると「学ぶ／教える」を意味するヘブライ語 אָלַף（'alaph）となり、「子らよ、来てわたしに聞け、わたしは主を恐るべきことをあなたがたに教えよう」（11節）という中心的な招きに響き合います。"
       }
     }
   ]

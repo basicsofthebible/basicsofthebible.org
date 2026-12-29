@@ -16,10 +16,12 @@
       "fr",
       "ru",
       "ko",
-      "de"
+      "de",
+      "id",
+      "ja"
     ],
     "alignment_mode": "bsb_heb_sort_to_tahot_1to1",
-    "generated_at_utc": "2026-12-27T04:49:04Z",
+    "generated_at_utc": "2026-12-29T20:11:21Z",
     "generator": "scripts/build_passage.py",
     "stats": {
       "verse_count": 23,
@@ -125,6 +127,14 @@
         "de": {
           "path": "data/de/luther_1912/luther1912.json",
           "sha256": "fb414621d5a3b03b230eaffaae030c8bdb4002786270fa738f81a39a04ca1e79"
+        },
+        "id": {
+          "path": "data/id/alkitab_yang_terbuka/indayt.json",
+          "sha256": "c98a9aa003c8060a1d60670d0909a2d20ce3540133d2918b1846b4844a2c7d15"
+        },
+        "ja": {
+          "path": "data/ja/kougo_yaku/japkougo.json",
+          "sha256": "548ce46d821e03dbb41787400a08088a6aa298c9835419f208d286f09062c814"
         }
       },
       "alignments": {
@@ -163,6 +173,14 @@
         "de": {
           "path": "sources/alignments/ps_034/de.json",
           "sha256": "af879157caae9660fe5efc4dbb599939bf023573b6b400c29ce9bee5e132faf4"
+        },
+        "id": {
+          "path": "sources/alignments/ps_034/id.json",
+          "sha256": "cd8f8e718ac67ea74d56e7c9534d76e4bd6ffbae8b9b99d42cd06ef7067b5dce"
+        },
+        "ja": {
+          "path": "sources/alignments/ps_034/ja.json",
+          "sha256": "98c0a78551f28a7d424bce99f53d4ee2ae72a4a6285ea5f5f2290feca33eafae"
         }
       }
     }
@@ -272,6 +290,28 @@
       "aligned": true,
       "superscription_inlined": false,
       "superscription_split": "sidecar"
+    },
+    "id": {
+      "id": "id",
+      "name": "Alkitab Yang Terbuka (AYT)",
+      "native_name": "Bahasa Indonesia",
+      "dir": "ltr",
+      "license": "CC BY-NC-SA 4.0",
+      "attribution": "Indonesian Alkitab Yang Terbuka (AYT, indayt), © 2011–2024 YLSA-AYT, CC BY-NC-SA 4.0 / CC BY-NC 4.0, normalized from eBible.org USFM.",
+      "aligned": true,
+      "superscription_inlined": false,
+      "strip_hebrew_verse_markers": true,
+      "superscription_split": "sidecar"
+    },
+    "ja": {
+      "id": "ja",
+      "name": "Kougo-yaku (口語訳 1954/1955)",
+      "native_name": "日本語",
+      "dir": "ltr",
+      "license": "Public Domain",
+      "attribution": "Japanese Kougo-yaku 口語訳「聖書」(1954/1955年版), Public Domain (copyright expired Jan 1, 2006), normalized from seven1m/open-bibles OSIS XML.",
+      "aligned": true,
+      "superscription_inlined": false
     }
   },
   "verses": [
@@ -1240,6 +1280,170 @@
               "he_word_id": null
             }
           ]
+        },
+        "id": {
+          "text": "Nyanyian Daud ketika dia mengubah perilakunya di hadapan Abimelekh, yang mengusirnya, lalu dia pergi.",
+          "spans": [
+            {
+              "text": "Nyanyian",
+              "he_word_id": "Ps.34.1.1",
+              "dstrong": "H1732",
+              "strongs_simple": "H1732",
+              "is_divine_name": false
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "Daud",
+              "he_word_id": "Ps.34.1.1",
+              "dstrong": "H1732",
+              "strongs_simple": "H1732",
+              "is_divine_name": false
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "ketika",
+              "he_word_id": "Ps.34.1.2",
+              "dstrong": "H8138A",
+              "strongs_simple": "H8138",
+              "is_divine_name": false
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "dia mengubah",
+              "he_word_id": "Ps.34.1.2",
+              "dstrong": "H8138A",
+              "strongs_simple": "H8138",
+              "is_divine_name": false
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "perilakunya",
+              "he_word_id": "Ps.34.1.4",
+              "dstrong": "H2940",
+              "strongs_simple": "H2940",
+              "is_divine_name": false
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "di hadapan",
+              "he_word_id": "Ps.34.1.5",
+              "dstrong": "H6440G",
+              "strongs_simple": "H6440",
+              "is_divine_name": false
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "Abimelekh",
+              "he_word_id": "Ps.34.1.6",
+              "dstrong": "H0040I",
+              "strongs_simple": "H0040",
+              "is_divine_name": false
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "yang mengusirnya",
+              "he_word_id": "Ps.34.1.7",
+              "dstrong": "H1644G",
+              "strongs_simple": "H1644",
+              "is_divine_name": false
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "lalu",
+              "he_word_id": "Ps.34.1.8",
+              "dstrong": "H1980G",
+              "strongs_simple": "H1980",
+              "is_divine_name": false
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "dia pergi",
+              "he_word_id": "Ps.34.1.8",
+              "dstrong": "H1980G",
+              "strongs_simple": "H1980",
+              "is_divine_name": false
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "ダビデがアビメレクの前で狂ったさまをよそおい、追われて出ていったときの歌",
+          "spans": [
+            {
+              "text": "ダビデ",
+              "he_word_id": "Ps.34.1.1"
+            },
+            {
+              "text": "が",
+              "he_word_id": null
+            },
+            {
+              "text": "アビメレク",
+              "he_word_id": "Ps.34.1.6"
+            },
+            {
+              "text": "の",
+              "he_word_id": null
+            },
+            {
+              "text": "前で",
+              "he_word_id": "Ps.34.1.5"
+            },
+            {
+              "text": "狂ったさまを",
+              "he_word_id": "Ps.34.1.4"
+            },
+            {
+              "text": "よそおい",
+              "he_word_id": "Ps.34.1.2"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "追われて",
+              "he_word_id": "Ps.34.1.7"
+            },
+            {
+              "text": "出ていった",
+              "he_word_id": "Ps.34.1.8"
+            },
+            {
+              "text": "ときの歌",
+              "he_word_id": null
+            }
+          ]
         }
       }
     },
@@ -2192,6 +2396,133 @@
               "he_word_id": null
             }
           ]
+        },
+        "id": {
+          "text": "Aku akan memuji TUHAN setiap waktu; mulutku akan terus-menerus memuji Engkau.",
+          "spans": [
+            {
+              "text": "Aku akan memuji",
+              "he_word_id": "Ps.34.2.1",
+              "dstrong": "H1288",
+              "strongs_simple": "H1288",
+              "is_divine_name": false
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "TUHAN",
+              "he_word_id": "Ps.34.2.3",
+              "dstrong": "H3068G",
+              "strongs_simple": "H3068",
+              "is_divine_name": true
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "setiap",
+              "he_word_id": "Ps.34.2.4",
+              "dstrong": "H3605",
+              "strongs_simple": "H3605",
+              "is_divine_name": false
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "waktu",
+              "he_word_id": "Ps.34.2.5",
+              "dstrong": "H6256",
+              "strongs_simple": "H6256",
+              "is_divine_name": false
+            },
+            {
+              "text": "; ",
+              "he_word_id": null
+            },
+            {
+              "text": "mulutku",
+              "he_word_id": "Ps.34.2.8",
+              "dstrong": "H6310G",
+              "strongs_simple": "H6310",
+              "is_divine_name": false
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "akan terus-menerus",
+              "he_word_id": "Ps.34.2.6",
+              "dstrong": "H8548",
+              "strongs_simple": "H8548",
+              "is_divine_name": false
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "memuji Engkau",
+              "he_word_id": "Ps.34.2.7",
+              "dstrong": "H8416",
+              "strongs_simple": "H8416",
+              "is_divine_name": false
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "わたしは常に主をほめまつる。そのさんびはわたしの口に絶えない。",
+          "spans": [
+            {
+              "text": "わたしは",
+              "he_word_id": null
+            },
+            {
+              "text": "常に",
+              "he_word_id": "Ps.34.2.4"
+            },
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.2.3"
+            },
+            {
+              "text": "を",
+              "he_word_id": null
+            },
+            {
+              "text": "ほめまつる",
+              "he_word_id": "Ps.34.2.1"
+            },
+            {
+              "text": "。",
+              "he_word_id": null
+            },
+            {
+              "text": "そのさんびは",
+              "he_word_id": "Ps.34.2.7"
+            },
+            {
+              "text": "わたしの口に",
+              "he_word_id": "Ps.34.2.8"
+            },
+            {
+              "text": "絶えない",
+              "he_word_id": "Ps.34.2.6"
+            },
+            {
+              "text": "。",
+              "he_word_id": null
+            }
+          ]
         }
       }
     },
@@ -2943,6 +3274,112 @@
             },
             {
               "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "id": {
+          "text": "Jiwaku bermegah di dalam TUHAN; orang yang rendah hati akan mendengar dan bersukacita.",
+          "spans": [
+            {
+              "text": "Jiwaku",
+              "he_word_id": "Ps.34.3.3"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "bermegah",
+              "he_word_id": "Ps.34.3.2"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "di dalam",
+              "he_word_id": null
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "TUHAN",
+              "he_word_id": "Ps.34.3.1"
+            },
+            {
+              "text": "; ",
+              "he_word_id": null
+            },
+            {
+              "text": "orang yang rendah hati",
+              "he_word_id": "Ps.34.3.5"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "akan mendengar",
+              "he_word_id": "Ps.34.3.4"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "dan bersukacita",
+              "he_word_id": "Ps.34.3.6"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "わが魂は主によって誇る。苦しむ者はこれを聞いて喜ぶであろう。",
+          "spans": [
+            {
+              "text": "わが魂は",
+              "he_word_id": "Ps.34.3.3"
+            },
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.3.1"
+            },
+            {
+              "text": "によって",
+              "he_word_id": null
+            },
+            {
+              "text": "誇る",
+              "he_word_id": "Ps.34.3.2"
+            },
+            {
+              "text": "。",
+              "he_word_id": null
+            },
+            {
+              "text": "苦しむ者は",
+              "he_word_id": "Ps.34.3.5"
+            },
+            {
+              "text": "これを",
+              "he_word_id": null
+            },
+            {
+              "text": "聞いて",
+              "he_word_id": "Ps.34.3.4"
+            },
+            {
+              "text": "喜ぶであろう",
+              "he_word_id": "Ps.34.3.6"
+            },
+            {
+              "text": "。",
               "he_word_id": null
             }
           ]
@@ -3739,6 +4176,104 @@
             },
             {
               "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "id": {
+          "text": "Agungkanlah TUHAN bersamaku, dan marilah kita tinggikan nama-Nya bersama-sama.",
+          "spans": [
+            {
+              "text": "Agungkanlah",
+              "he_word_id": "Ps.34.4.1"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "TUHAN",
+              "he_word_id": "Ps.34.4.2"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "bersamaku",
+              "he_word_id": "Ps.34.4.3"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "dan marilah kita tinggikan",
+              "he_word_id": "Ps.34.4.4"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "nama-Nya",
+              "he_word_id": "Ps.34.4.5"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "bersama-sama",
+              "he_word_id": "Ps.34.4.6"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "わたしと共に主をあがめよ、われらは共にみ名をほめたたえよう。",
+          "spans": [
+            {
+              "text": "わたしと共に",
+              "he_word_id": "Ps.34.4.3"
+            },
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.4.2"
+            },
+            {
+              "text": "を",
+              "he_word_id": null
+            },
+            {
+              "text": "あがめよ",
+              "he_word_id": "Ps.34.4.1"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "われらは",
+              "he_word_id": null
+            },
+            {
+              "text": "共に",
+              "he_word_id": "Ps.34.4.6"
+            },
+            {
+              "text": "み名を",
+              "he_word_id": "Ps.34.4.5"
+            },
+            {
+              "text": "ほめたたえよう",
+              "he_word_id": "Ps.34.4.4"
+            },
+            {
+              "text": "。",
               "he_word_id": null
             }
           ]
@@ -4559,6 +5094,124 @@
               "he_word_id": null
             }
           ]
+        },
+        "id": {
+          "text": "Aku mencari TUHAN, lalu Dia menjawabku, dan melepaskan aku dari semua ketakutanku.",
+          "spans": [
+            {
+              "text": "Aku mencari",
+              "he_word_id": "Ps.34.5.1"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "TUHAN",
+              "he_word_id": "Ps.34.5.3"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "lalu Dia menjawabku",
+              "he_word_id": "Ps.34.5.4"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "dan",
+              "he_word_id": null
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "melepaskan aku",
+              "he_word_id": "Ps.34.5.7"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "dari semua",
+              "he_word_id": "Ps.34.5.5"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "ketakutanku",
+              "he_word_id": "Ps.34.5.6"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "わたしが主に求めたとき、主はわたしに答え、すべての恐れからわたしを助け出された。",
+          "spans": [
+            {
+              "text": "わたしが",
+              "he_word_id": null
+            },
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.5.3"
+            },
+            {
+              "text": "に",
+              "he_word_id": null
+            },
+            {
+              "text": "求めたとき",
+              "he_word_id": "Ps.34.5.1"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.5.4"
+            },
+            {
+              "text": "は",
+              "he_word_id": null
+            },
+            {
+              "text": "わたしに答え",
+              "he_word_id": "Ps.34.5.4"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "すべての",
+              "he_word_id": "Ps.34.5.5"
+            },
+            {
+              "text": "恐れから",
+              "he_word_id": "Ps.34.5.6"
+            },
+            {
+              "text": "わたしを助け出された",
+              "he_word_id": "Ps.34.5.7"
+            },
+            {
+              "text": "。",
+              "he_word_id": null
+            }
+          ]
         }
       }
     },
@@ -5360,6 +6013,112 @@
             },
             {
               "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "id": {
+          "text": "Orang-orang yang memandang kepada-Nya menjadi bersinar, dan wajah mereka tidak merasa malu.",
+          "spans": [
+            {
+              "text": "Orang-orang yang memandang",
+              "he_word_id": "Ps.34.6.1"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "kepada-Nya",
+              "he_word_id": "Ps.34.6.2"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "menjadi bersinar",
+              "he_word_id": "Ps.34.6.3"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "dan wajah mereka",
+              "he_word_id": "Ps.34.6.4"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "tidak",
+              "he_word_id": "Ps.34.6.5"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "merasa malu",
+              "he_word_id": "Ps.34.6.6"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "主を仰ぎ見て、光を得よ、そうすれば、あなたがたは、恥じて顔を赤くすることはない。",
+          "spans": [
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.6.2"
+            },
+            {
+              "text": "を",
+              "he_word_id": null
+            },
+            {
+              "text": "仰ぎ見て",
+              "he_word_id": "Ps.34.6.1"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "光を得よ",
+              "he_word_id": "Ps.34.6.3"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "そうすれば、あなたがたは、",
+              "he_word_id": null
+            },
+            {
+              "text": "恥じて",
+              "he_word_id": "Ps.34.6.6"
+            },
+            {
+              "text": "顔を",
+              "he_word_id": "Ps.34.6.4"
+            },
+            {
+              "text": "赤くする",
+              "he_word_id": "Ps.34.6.6"
+            },
+            {
+              "text": "ことはない",
+              "he_word_id": "Ps.34.6.5"
+            },
+            {
+              "text": "。",
               "he_word_id": null
             }
           ]
@@ -6350,6 +7109,136 @@
               "he_word_id": null
             }
           ]
+        },
+        "id": {
+          "text": "Orang yang tertindas ini memanggil, dan TUHAN mendengarnya; lalu menyelamatkannya dari semua kesesakannya.",
+          "spans": [
+            {
+              "text": "Orang yang tertindas",
+              "he_word_id": "Ps.34.7.2"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "ini",
+              "he_word_id": "Ps.34.7.1"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "memanggil",
+              "he_word_id": "Ps.34.7.3"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "dan",
+              "he_word_id": null
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "TUHAN",
+              "he_word_id": "Ps.34.7.4"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "mendengarnya",
+              "he_word_id": "Ps.34.7.5"
+            },
+            {
+              "text": "; ",
+              "he_word_id": null
+            },
+            {
+              "text": "lalu menyelamatkannya",
+              "he_word_id": "Ps.34.7.8"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "dari semua",
+              "he_word_id": "Ps.34.7.6"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "kesesakannya",
+              "he_word_id": "Ps.34.7.7"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "この苦しむ者が呼ばわったとき、主は聞いて、すべての悩みから救い出された。",
+          "spans": [
+            {
+              "text": "この",
+              "he_word_id": "Ps.34.7.1"
+            },
+            {
+              "text": "苦しむ者が",
+              "he_word_id": "Ps.34.7.2"
+            },
+            {
+              "text": "呼ばわったとき",
+              "he_word_id": "Ps.34.7.3"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.7.4"
+            },
+            {
+              "text": "は",
+              "he_word_id": null
+            },
+            {
+              "text": "聞いて",
+              "he_word_id": "Ps.34.7.5"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "すべての",
+              "he_word_id": "Ps.34.7.6"
+            },
+            {
+              "text": "悩みから",
+              "he_word_id": "Ps.34.7.7"
+            },
+            {
+              "text": "救い出された",
+              "he_word_id": "Ps.34.7.8"
+            },
+            {
+              "text": "。",
+              "he_word_id": null
+            }
+          ]
         }
       }
     },
@@ -7103,6 +7992,104 @@
             },
             {
               "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "id": {
+          "text": "Malaikat TUHAN berkemah di sekeliling orang-orang yang takut kepada-Nya, dan melepaskan mereka.",
+          "spans": [
+            {
+              "text": "Malaikat",
+              "he_word_id": "Ps.34.8.2"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "TUHAN",
+              "he_word_id": "Ps.34.8.3"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "berkemah",
+              "he_word_id": "Ps.34.8.1"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "di sekeliling",
+              "he_word_id": "Ps.34.8.4"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "orang-orang yang takut kepada-Nya",
+              "he_word_id": "Ps.34.8.5"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "dan melepaskan mereka",
+              "he_word_id": "Ps.34.8.6"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "主の使は主を恐れる者のまわりに陣をしいて彼らを助けられる。",
+          "spans": [
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.8.3"
+            },
+            {
+              "text": "の",
+              "he_word_id": null
+            },
+            {
+              "text": "使は",
+              "he_word_id": "Ps.34.8.2"
+            },
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.8.5"
+            },
+            {
+              "text": "を",
+              "he_word_id": null
+            },
+            {
+              "text": "恐れる者の",
+              "he_word_id": "Ps.34.8.5"
+            },
+            {
+              "text": "まわりに",
+              "he_word_id": "Ps.34.8.4"
+            },
+            {
+              "text": "陣をしいて",
+              "he_word_id": "Ps.34.8.1"
+            },
+            {
+              "text": "彼らを助けられる",
+              "he_word_id": "Ps.34.8.6"
+            },
+            {
+              "text": "。",
               "he_word_id": null
             }
           ]
@@ -8205,6 +9192,140 @@
               "he_word_id": null
             }
           ]
+        },
+        "id": {
+          "text": "Rasakanlah dan lihatlah bahwa TUHAN itu baik! Diberkatilah orang yang mencari perlindungan dalam Dia!",
+          "spans": [
+            {
+              "text": "Rasakanlah",
+              "he_word_id": "Ps.34.9.1"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "dan lihatlah",
+              "he_word_id": "Ps.34.9.2"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "bahwa",
+              "he_word_id": "Ps.34.9.3"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "TUHAN",
+              "he_word_id": "Ps.34.9.5"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "itu baik",
+              "he_word_id": "Ps.34.9.4"
+            },
+            {
+              "text": "! ",
+              "he_word_id": null
+            },
+            {
+              "text": "Diberkatilah",
+              "he_word_id": "Ps.34.9.6"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "orang",
+              "he_word_id": "Ps.34.9.7"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "yang mencari perlindungan",
+              "he_word_id": "Ps.34.9.8"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "dalam Dia",
+              "he_word_id": "Ps.34.9.9"
+            },
+            {
+              "text": "!",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "主の恵みふかきことを味わい知れ、主に寄り頼む人はさいわいである。",
+          "spans": [
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.9.5"
+            },
+            {
+              "text": "の",
+              "he_word_id": null
+            },
+            {
+              "text": "恵みふかき",
+              "he_word_id": "Ps.34.9.4"
+            },
+            {
+              "text": "ことを",
+              "he_word_id": "Ps.34.9.3"
+            },
+            {
+              "text": "味わい",
+              "he_word_id": "Ps.34.9.1"
+            },
+            {
+              "text": "知れ",
+              "he_word_id": "Ps.34.9.2"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.9.9"
+            },
+            {
+              "text": "に",
+              "he_word_id": null
+            },
+            {
+              "text": "寄り頼む",
+              "he_word_id": "Ps.34.9.8"
+            },
+            {
+              "text": "人は",
+              "he_word_id": "Ps.34.9.7"
+            },
+            {
+              "text": "さいわいである",
+              "he_word_id": "Ps.34.9.6"
+            },
+            {
+              "text": "。",
+              "he_word_id": null
+            }
+          ]
         }
       }
     },
@@ -9089,6 +10210,144 @@
             },
             {
               "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "id": {
+          "text": "Takutlah kepada TUHAN, hai orang-orang kudus-Nya, karena orang yang takut kepada-Nya takkan kekurangan.",
+          "spans": [
+            {
+              "text": "Takutlah",
+              "he_word_id": "Ps.34.10.1"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "kepada",
+              "he_word_id": null
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "TUHAN",
+              "he_word_id": "Ps.34.10.3"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "hai orang-orang kudus-Nya",
+              "he_word_id": "Ps.34.10.4"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "karena",
+              "he_word_id": "Ps.34.10.5"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "orang yang takut kepada-Nya",
+              "he_word_id": "Ps.34.10.8"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "takkan",
+              "he_word_id": "Ps.34.10.6"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "kekurangan",
+              "he_word_id": "Ps.34.10.7"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "主の聖徒よ、主を恐れよ、主を恐れる者には乏しいことがないからである。",
+          "spans": [
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.10.4"
+            },
+            {
+              "text": "の",
+              "he_word_id": null
+            },
+            {
+              "text": "聖徒よ",
+              "he_word_id": "Ps.34.10.4"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.10.3"
+            },
+            {
+              "text": "を",
+              "he_word_id": null
+            },
+            {
+              "text": "恐れよ",
+              "he_word_id": "Ps.34.10.1"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.10.8"
+            },
+            {
+              "text": "を",
+              "he_word_id": null
+            },
+            {
+              "text": "恐れる者には",
+              "he_word_id": "Ps.34.10.8"
+            },
+            {
+              "text": "乏しいこと",
+              "he_word_id": "Ps.34.10.7"
+            },
+            {
+              "text": "が",
+              "he_word_id": null
+            },
+            {
+              "text": "ない",
+              "he_word_id": "Ps.34.10.6"
+            },
+            {
+              "text": "からである",
+              "he_word_id": "Ps.34.10.5"
+            },
+            {
+              "text": "。",
               "he_word_id": null
             }
           ]
@@ -10173,6 +11432,136 @@
               "he_word_id": null
             }
           ]
+        },
+        "id": {
+          "text": "Singa-singa muda kekurangan dan kelaparan, tetapi orang-orang yang mencari TUHAN, tidak kekurangan sesuatu pun yang baik.",
+          "spans": [
+            {
+              "text": "Singa-singa muda",
+              "he_word_id": "Ps.34.11.1"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "kekurangan",
+              "he_word_id": "Ps.34.11.2"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "dan kelaparan",
+              "he_word_id": "Ps.34.11.3"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "tetapi orang-orang yang mencari",
+              "he_word_id": "Ps.34.11.4"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "TUHAN",
+              "he_word_id": "Ps.34.11.5"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "tidak",
+              "he_word_id": "Ps.34.11.6"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "kekurangan",
+              "he_word_id": "Ps.34.11.7"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "sesuatu pun",
+              "he_word_id": "Ps.34.11.8"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "yang baik",
+              "he_word_id": "Ps.34.11.9"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "若きししは乏しくなって飢えることがある。しかし主を求める者は良き物に欠けることはない。",
+          "spans": [
+            {
+              "text": "若きししは",
+              "he_word_id": "Ps.34.11.1"
+            },
+            {
+              "text": "乏しくなって",
+              "he_word_id": "Ps.34.11.2"
+            },
+            {
+              "text": "飢えることがある",
+              "he_word_id": "Ps.34.11.3"
+            },
+            {
+              "text": "。",
+              "he_word_id": null
+            },
+            {
+              "text": "しかし",
+              "he_word_id": null
+            },
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.11.5"
+            },
+            {
+              "text": "を",
+              "he_word_id": null
+            },
+            {
+              "text": "求める者は",
+              "he_word_id": "Ps.34.11.4"
+            },
+            {
+              "text": "良き物に",
+              "he_word_id": "Ps.34.11.9"
+            },
+            {
+              "text": "欠ける",
+              "he_word_id": "Ps.34.11.7"
+            },
+            {
+              "text": "ことはない",
+              "he_word_id": "Ps.34.11.6"
+            },
+            {
+              "text": "。",
+              "he_word_id": null
+            }
+          ]
         }
       }
     },
@@ -11081,6 +12470,128 @@
             },
             {
               "text": ":",
+              "he_word_id": null
+            }
+          ]
+        },
+        "id": {
+          "text": "Datanglah, anak-anak, dengarkan aku; aku akan mengajarimu takut akan TUHAN.",
+          "spans": [
+            {
+              "text": "Datanglah",
+              "he_word_id": "Ps.34.12.1"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "anak-anak",
+              "he_word_id": "Ps.34.12.2"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "dengarkan",
+              "he_word_id": "Ps.34.12.3"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "aku",
+              "he_word_id": "Ps.34.12.4"
+            },
+            {
+              "text": "; ",
+              "he_word_id": null
+            },
+            {
+              "text": "aku akan mengajarimu",
+              "he_word_id": "Ps.34.12.7"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "takut",
+              "he_word_id": "Ps.34.12.5"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "akan",
+              "he_word_id": null
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "TUHAN",
+              "he_word_id": "Ps.34.12.6"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "子らよ、来てわたしに聞け、わたしは主を恐るべきことをあなたがたに教えよう。",
+          "spans": [
+            {
+              "text": "子らよ",
+              "he_word_id": "Ps.34.12.2"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "来て",
+              "he_word_id": "Ps.34.12.1"
+            },
+            {
+              "text": "わたしに",
+              "he_word_id": "Ps.34.12.4"
+            },
+            {
+              "text": "聞け",
+              "he_word_id": "Ps.34.12.3"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "わたしは",
+              "he_word_id": null
+            },
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.12.6"
+            },
+            {
+              "text": "を",
+              "he_word_id": null
+            },
+            {
+              "text": "恐るべきことを",
+              "he_word_id": "Ps.34.12.5"
+            },
+            {
+              "text": "あなたがたに教えよう",
+              "he_word_id": "Ps.34.12.7"
+            },
+            {
+              "text": "。",
               "he_word_id": null
             }
           ]
@@ -12064,6 +13575,132 @@
               "he_word_id": null
             }
           ]
+        },
+        "id": {
+          "text": "Siapakah orang yang berhasrat pada kehidupan, serta suka melihat tahun-tahun kebaikan?",
+          "spans": [
+            {
+              "text": "Siapakah",
+              "he_word_id": "Ps.34.13.1"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "orang",
+              "he_word_id": "Ps.34.13.2"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "yang berhasrat",
+              "he_word_id": "Ps.34.13.3"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "pada",
+              "he_word_id": null
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "kehidupan",
+              "he_word_id": "Ps.34.13.4"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "serta suka",
+              "he_word_id": "Ps.34.13.5"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "melihat",
+              "he_word_id": "Ps.34.13.7"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "tahun-tahun",
+              "he_word_id": "Ps.34.13.6"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "kebaikan",
+              "he_word_id": "Ps.34.13.8"
+            },
+            {
+              "text": "?",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "さいわいを見ようとして、いのちを慕い、ながらえることを好む人はだれか。",
+          "spans": [
+            {
+              "text": "さいわいを",
+              "he_word_id": "Ps.34.13.8"
+            },
+            {
+              "text": "見ようとして",
+              "he_word_id": "Ps.34.13.7"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "いのちを",
+              "he_word_id": "Ps.34.13.4"
+            },
+            {
+              "text": "慕い",
+              "he_word_id": "Ps.34.13.3"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "ながらえることを",
+              "he_word_id": "Ps.34.13.6"
+            },
+            {
+              "text": "好む",
+              "he_word_id": "Ps.34.13.5"
+            },
+            {
+              "text": "人は",
+              "he_word_id": "Ps.34.13.2"
+            },
+            {
+              "text": "だれか",
+              "he_word_id": "Ps.34.13.1"
+            },
+            {
+              "text": "。",
+              "he_word_id": null
+            }
+          ]
         }
       }
     },
@@ -12819,6 +14456,104 @@
             },
             {
               "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "id": {
+          "text": "Awasi lidahmu dari yang jahat, serta bibirmu dari perkataan yang menipu.",
+          "spans": [
+            {
+              "text": "Awasi",
+              "he_word_id": "Ps.34.14.1"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "lidahmu",
+              "he_word_id": "Ps.34.14.2"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "dari yang jahat",
+              "he_word_id": "Ps.34.14.3"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "serta bibirmu",
+              "he_word_id": "Ps.34.14.4"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "dari perkataan",
+              "he_word_id": "Ps.34.14.5"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "yang menipu",
+              "he_word_id": "Ps.34.14.6"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "あなたの舌をおさえて悪を言わせず、あなたのくちびるをおさえて偽りを言わすな。",
+          "spans": [
+            {
+              "text": "あなたの舌を",
+              "he_word_id": "Ps.34.14.2"
+            },
+            {
+              "text": "おさえて",
+              "he_word_id": "Ps.34.14.1"
+            },
+            {
+              "text": "悪を",
+              "he_word_id": "Ps.34.14.3"
+            },
+            {
+              "text": "言わせず",
+              "he_word_id": "Ps.34.14.5"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "あなたのくちびるを",
+              "he_word_id": "Ps.34.14.4"
+            },
+            {
+              "text": "おさえて",
+              "he_word_id": "Ps.34.14.1"
+            },
+            {
+              "text": "偽りを",
+              "he_word_id": "Ps.34.14.6"
+            },
+            {
+              "text": "言わすな",
+              "he_word_id": "Ps.34.14.5"
+            },
+            {
+              "text": "。",
               "he_word_id": null
             }
           ]
@@ -13701,6 +15436,112 @@
               "he_word_id": null
             }
           ]
+        },
+        "id": {
+          "text": "Berpalinglah dari yang jahat dan lakukan yang baik; carilah damai sejahtera dan kejarlah itu.",
+          "spans": [
+            {
+              "text": "Berpalinglah",
+              "he_word_id": "Ps.34.15.1"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "dari yang jahat",
+              "he_word_id": "Ps.34.15.2"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "dan lakukan",
+              "he_word_id": "Ps.34.15.3"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "yang baik",
+              "he_word_id": "Ps.34.15.4"
+            },
+            {
+              "text": "; ",
+              "he_word_id": null
+            },
+            {
+              "text": "carilah",
+              "he_word_id": "Ps.34.15.5"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "damai sejahtera",
+              "he_word_id": "Ps.34.15.6"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "dan kejarlah itu",
+              "he_word_id": "Ps.34.15.7"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "悪を離れて善をおこない、やわらぎを求めて、これを努めよ。",
+          "spans": [
+            {
+              "text": "悪を",
+              "he_word_id": "Ps.34.15.2"
+            },
+            {
+              "text": "離れて",
+              "he_word_id": "Ps.34.15.1"
+            },
+            {
+              "text": "善を",
+              "he_word_id": "Ps.34.15.4"
+            },
+            {
+              "text": "おこない",
+              "he_word_id": "Ps.34.15.3"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "やわらぎを",
+              "he_word_id": "Ps.34.15.6"
+            },
+            {
+              "text": "求めて",
+              "he_word_id": "Ps.34.15.5"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "これを努めよ",
+              "he_word_id": "Ps.34.15.7"
+            },
+            {
+              "text": "。",
+              "he_word_id": null
+            }
+          ]
         }
       }
     },
@@ -14562,6 +16403,112 @@
               "he_word_id": null
             }
           ]
+        },
+        "id": {
+          "text": "Mata TUHAN mengarah ke orang-orang benar, dan telinga-Nya mengarah ke seruan minta tolong mereka.",
+          "spans": [
+            {
+              "text": "Mata",
+              "he_word_id": "Ps.34.16.1"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "TUHAN",
+              "he_word_id": "Ps.34.16.2"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "mengarah ke",
+              "he_word_id": "Ps.34.16.3"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "orang-orang benar",
+              "he_word_id": "Ps.34.16.4"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "dan telinga-Nya",
+              "he_word_id": "Ps.34.16.5"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "mengarah ke",
+              "he_word_id": "Ps.34.16.6"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "seruan minta tolong mereka",
+              "he_word_id": "Ps.34.16.7"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "主の目は正しい人をかえりみ、その耳は彼らの叫びに傾く。",
+          "spans": [
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.16.2"
+            },
+            {
+              "text": "の",
+              "he_word_id": null
+            },
+            {
+              "text": "目は",
+              "he_word_id": "Ps.34.16.1"
+            },
+            {
+              "text": "正しい人を",
+              "he_word_id": "Ps.34.16.4"
+            },
+            {
+              "text": "かえりみ",
+              "he_word_id": "Ps.34.16.3"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "その耳は",
+              "he_word_id": "Ps.34.16.5"
+            },
+            {
+              "text": "彼らの叫びに",
+              "he_word_id": "Ps.34.16.7"
+            },
+            {
+              "text": "傾く",
+              "he_word_id": "Ps.34.16.6"
+            },
+            {
+              "text": "。",
+              "he_word_id": null
+            }
+          ]
         }
       }
     },
@@ -15409,6 +17356,116 @@
               "he_word_id": null
             }
           ]
+        },
+        "id": {
+          "text": "Wajah TUHAN menentang mereka yang berbuat kejahatan, untuk menghapus kenangan tentang mereka di bumi.",
+          "spans": [
+            {
+              "text": "Wajah",
+              "he_word_id": "Ps.34.17.1"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "TUHAN",
+              "he_word_id": "Ps.34.17.2"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "menentang mereka yang berbuat",
+              "he_word_id": "Ps.34.17.3"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "kejahatan",
+              "he_word_id": "Ps.34.17.4"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "untuk menghapus",
+              "he_word_id": "Ps.34.17.5"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "kenangan tentang mereka",
+              "he_word_id": "Ps.34.17.7"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "di bumi",
+              "he_word_id": "Ps.34.17.6"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "主のみ顔は悪を行う者にむかい、その記憶を地から断ち滅ぼされる。",
+          "spans": [
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.17.2"
+            },
+            {
+              "text": "の",
+              "he_word_id": null
+            },
+            {
+              "text": "み顔は",
+              "he_word_id": "Ps.34.17.1"
+            },
+            {
+              "text": "悪を",
+              "he_word_id": "Ps.34.17.4"
+            },
+            {
+              "text": "行う者に",
+              "he_word_id": "Ps.34.17.3"
+            },
+            {
+              "text": "むかい",
+              "he_word_id": null
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "その記憶を",
+              "he_word_id": "Ps.34.17.7"
+            },
+            {
+              "text": "地から",
+              "he_word_id": "Ps.34.17.6"
+            },
+            {
+              "text": "断ち滅ぼされる",
+              "he_word_id": "Ps.34.17.5"
+            },
+            {
+              "text": "。",
+              "he_word_id": null
+            }
+          ]
         }
       }
     },
@@ -16179,6 +18236,120 @@
             },
             {
               "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "id": {
+          "text": "Orang benar berseru, TUHAN mendengarnya, dan melepaskan mereka dari semua kesusahannya.",
+          "spans": [
+            {
+              "text": "Orang benar",
+              "he_word_id": null
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "berseru",
+              "he_word_id": "Ps.34.18.1"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "TUHAN",
+              "he_word_id": "Ps.34.18.2"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "mendengarnya",
+              "he_word_id": "Ps.34.18.3"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "dan melepaskan mereka",
+              "he_word_id": "Ps.34.18.6"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "dari semua",
+              "he_word_id": "Ps.34.18.4"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "kesusahannya",
+              "he_word_id": "Ps.34.18.5"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "正しい者が助けを叫び求めるとき、主は聞いて、彼らをそのすべての悩みから助け出される。",
+          "spans": [
+            {
+              "text": "正しい者が",
+              "he_word_id": null
+            },
+            {
+              "text": "助けを叫び求めるとき",
+              "he_word_id": "Ps.34.18.1"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.18.2"
+            },
+            {
+              "text": "は",
+              "he_word_id": null
+            },
+            {
+              "text": "聞いて",
+              "he_word_id": "Ps.34.18.3"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "彼らを",
+              "he_word_id": null
+            },
+            {
+              "text": "そのすべての",
+              "he_word_id": "Ps.34.18.4"
+            },
+            {
+              "text": "悩みから",
+              "he_word_id": "Ps.34.18.5"
+            },
+            {
+              "text": "助け出される",
+              "he_word_id": "Ps.34.18.6"
+            },
+            {
+              "text": "。",
               "he_word_id": null
             }
           ]
@@ -17051,6 +19222,128 @@
               "he_word_id": null
             }
           ]
+        },
+        "id": {
+          "text": "TUHAN dekat dengan yang patah hati, dan menyelamatkan mereka yang hancur dalam roh.",
+          "spans": [
+            {
+              "text": "TUHAN",
+              "he_word_id": "Ps.34.19.2"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "dekat",
+              "he_word_id": "Ps.34.19.1"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "dengan yang patah",
+              "he_word_id": "Ps.34.19.3"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "hati",
+              "he_word_id": "Ps.34.19.4"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "dan",
+              "he_word_id": "Ps.34.19.5"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "menyelamatkan",
+              "he_word_id": "Ps.34.19.8"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "mereka yang hancur",
+              "he_word_id": "Ps.34.19.6"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "dalam",
+              "he_word_id": null
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "roh",
+              "he_word_id": "Ps.34.19.7"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "主は心の砕けた者に近く、たましいの悔いくずおれた者を救われる。",
+          "spans": [
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.19.2"
+            },
+            {
+              "text": "は",
+              "he_word_id": null
+            },
+            {
+              "text": "心の",
+              "he_word_id": "Ps.34.19.4"
+            },
+            {
+              "text": "砕けた者に",
+              "he_word_id": "Ps.34.19.3"
+            },
+            {
+              "text": "近く",
+              "he_word_id": "Ps.34.19.1"
+            },
+            {
+              "text": "、",
+              "he_word_id": null
+            },
+            {
+              "text": "たましいの",
+              "he_word_id": "Ps.34.19.7"
+            },
+            {
+              "text": "悔いくずおれた者を",
+              "he_word_id": "Ps.34.19.6"
+            },
+            {
+              "text": "救われる",
+              "he_word_id": "Ps.34.19.8"
+            },
+            {
+              "text": "。",
+              "he_word_id": null
+            }
+          ]
         }
       }
     },
@@ -17803,6 +20096,112 @@
             },
             {
               "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "id": {
+          "text": "Banyak penderitaan orang benar, tetapi TUHAN melepaskan mereka dari semua itu.",
+          "spans": [
+            {
+              "text": "Banyak",
+              "he_word_id": "Ps.34.20.1"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "penderitaan",
+              "he_word_id": "Ps.34.20.2"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "orang benar",
+              "he_word_id": "Ps.34.20.3"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "tetapi",
+              "he_word_id": null
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "TUHAN",
+              "he_word_id": "Ps.34.20.6"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "melepaskan mereka",
+              "he_word_id": "Ps.34.20.5"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "dari semua itu",
+              "he_word_id": "Ps.34.20.4"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "正しい者には災が多い。しかし、主はすべてその中から彼を助け出される。",
+          "spans": [
+            {
+              "text": "正しい者には",
+              "he_word_id": "Ps.34.20.3"
+            },
+            {
+              "text": "災が",
+              "he_word_id": "Ps.34.20.2"
+            },
+            {
+              "text": "多い",
+              "he_word_id": "Ps.34.20.1"
+            },
+            {
+              "text": "。",
+              "he_word_id": null
+            },
+            {
+              "text": "しかし、",
+              "he_word_id": null
+            },
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.20.6"
+            },
+            {
+              "text": "は",
+              "he_word_id": null
+            },
+            {
+              "text": "すべてその中から",
+              "he_word_id": "Ps.34.20.4"
+            },
+            {
+              "text": "彼を助け出される",
+              "he_word_id": "Ps.34.20.5"
+            },
+            {
+              "text": "。",
               "he_word_id": null
             }
           ]
@@ -18641,6 +21040,116 @@
               "he_word_id": null
             }
           ]
+        },
+        "id": {
+          "text": "Dia melindungi semua tulangnya; tidak ada satu pun darinya yang patah.",
+          "spans": [
+            {
+              "text": "Dia melindungi",
+              "he_word_id": "Ps.34.21.1"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "semua",
+              "he_word_id": "Ps.34.21.2"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "tulangnya",
+              "he_word_id": "Ps.34.21.3"
+            },
+            {
+              "text": "; ",
+              "he_word_id": null
+            },
+            {
+              "text": "tidak ada",
+              "he_word_id": "Ps.34.21.6"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "satu pun",
+              "he_word_id": "Ps.34.21.4"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "darinya",
+              "he_word_id": "Ps.34.21.5"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "yang patah",
+              "he_word_id": "Ps.34.21.7"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "主は彼の骨をことごとく守られる。その一つだに折られることはない。",
+          "spans": [
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.21.1"
+            },
+            {
+              "text": "は",
+              "he_word_id": null
+            },
+            {
+              "text": "彼の骨を",
+              "he_word_id": "Ps.34.21.3"
+            },
+            {
+              "text": "ことごとく",
+              "he_word_id": "Ps.34.21.2"
+            },
+            {
+              "text": "守られる",
+              "he_word_id": "Ps.34.21.1"
+            },
+            {
+              "text": "。",
+              "he_word_id": null
+            },
+            {
+              "text": "その一つ",
+              "he_word_id": "Ps.34.21.4"
+            },
+            {
+              "text": "だに",
+              "he_word_id": "Ps.34.21.5"
+            },
+            {
+              "text": "折られる",
+              "he_word_id": "Ps.34.21.7"
+            },
+            {
+              "text": "ことはない",
+              "he_word_id": "Ps.34.21.6"
+            },
+            {
+              "text": "。",
+              "he_word_id": null
+            }
+          ]
         }
       }
     },
@@ -19404,6 +21913,96 @@
             },
             {
               "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "id": {
+          "text": "Penderitaan akan membunuh orang fasik, dan pembenci orang benar akan dihukum.",
+          "spans": [
+            {
+              "text": "Penderitaan",
+              "he_word_id": "Ps.34.22.3"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "akan membunuh",
+              "he_word_id": "Ps.34.22.1"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "orang fasik",
+              "he_word_id": "Ps.34.22.2"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "dan pembenci",
+              "he_word_id": "Ps.34.22.4"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "orang benar",
+              "he_word_id": "Ps.34.22.5"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "akan dihukum",
+              "he_word_id": "Ps.34.22.6"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "悪は悪しき者を殺す。正しい者を憎む者は罪に定められる。",
+          "spans": [
+            {
+              "text": "悪は",
+              "he_word_id": "Ps.34.22.3"
+            },
+            {
+              "text": "悪しき者を",
+              "he_word_id": "Ps.34.22.2"
+            },
+            {
+              "text": "殺す",
+              "he_word_id": "Ps.34.22.1"
+            },
+            {
+              "text": "。",
+              "he_word_id": null
+            },
+            {
+              "text": "正しい者を",
+              "he_word_id": "Ps.34.22.5"
+            },
+            {
+              "text": "憎む者は",
+              "he_word_id": "Ps.34.22.4"
+            },
+            {
+              "text": "罪に定められる",
+              "he_word_id": "Ps.34.22.6"
+            },
+            {
+              "text": "。",
               "he_word_id": null
             }
           ]
@@ -20472,6 +23071,140 @@
             },
             {
               "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "id": {
+          "text": "TUHAN menebus jiwa hamba-hamba-Nya, dan semua yang mencari perlindungan di dalam-Nya tidak bersalah.",
+          "spans": [
+            {
+              "text": "TUHAN",
+              "he_word_id": "Ps.34.23.2"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "menebus",
+              "he_word_id": "Ps.34.23.1"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "jiwa",
+              "he_word_id": "Ps.34.23.3"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "hamba-hamba-Nya",
+              "he_word_id": "Ps.34.23.4"
+            },
+            {
+              "text": ", ",
+              "he_word_id": null
+            },
+            {
+              "text": "dan",
+              "he_word_id": "Ps.34.23.5"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "semua",
+              "he_word_id": "Ps.34.23.7"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "yang mencari perlindungan",
+              "he_word_id": "Ps.34.23.8"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "di dalam-Nya",
+              "he_word_id": "Ps.34.23.9"
+            },
+            {
+              "text": " ",
+              "he_word_id": null
+            },
+            {
+              "text": "tidak bersalah",
+              "he_word_id": "Ps.34.23.6"
+            },
+            {
+              "text": ".",
+              "he_word_id": null
+            }
+          ]
+        },
+        "ja": {
+          "text": "主はそのしもべらの命をあがなわれる。主に寄り頼む者はひとりだに罪に定められることはない。",
+          "spans": [
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.23.2"
+            },
+            {
+              "text": "は",
+              "he_word_id": null
+            },
+            {
+              "text": "そのしもべらの",
+              "he_word_id": "Ps.34.23.4"
+            },
+            {
+              "text": "命を",
+              "he_word_id": "Ps.34.23.3"
+            },
+            {
+              "text": "あがなわれる",
+              "he_word_id": "Ps.34.23.1"
+            },
+            {
+              "text": "。",
+              "he_word_id": null
+            },
+            {
+              "text": "主",
+              "he_word_id": "Ps.34.23.9"
+            },
+            {
+              "text": "に",
+              "he_word_id": null
+            },
+            {
+              "text": "寄り頼む者は",
+              "he_word_id": "Ps.34.23.8"
+            },
+            {
+              "text": "ひとりだに",
+              "he_word_id": "Ps.34.23.7"
+            },
+            {
+              "text": "罪に定められる",
+              "he_word_id": "Ps.34.23.6"
+            },
+            {
+              "text": "ことはない",
+              "he_word_id": "Ps.34.23.5"
+            },
+            {
+              "text": "。",
               "he_word_id": null
             }
           ]

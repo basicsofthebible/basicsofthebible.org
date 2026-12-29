@@ -14,6 +14,8 @@ const TRANSLATION_LABELS = {
   ru: "Russian (Synodal)",
   ko: "Korean (1910)",
   de: "German (Luther 1912)",
+  id: "Indonesian (AYT)",
+  ja: "Japanese (Kougo-yaku)",
 };
 
 /**

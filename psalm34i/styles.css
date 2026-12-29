@@ -14,6 +14,7 @@
   --font-zh-hant: "PingFang TC", "Noto Sans CJK TC", "Microsoft YaHei", "Microsoft JhengHei", sans-serif;
   --font-devanagari: "Nirmala UI", "Kohinoor Devanagari", "Noto Sans Devanagari", "Mangal", sans-serif;
   --font-korean: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif;
+  --font-japanese: "Yu Gothic UI", "Meiryo", "Hiragino Kaku Gothic ProN", "Noto Sans CJK JP", sans-serif;
 
   /* Semantic highlight colors (Light Mode) */
   --hl-initial: #336699;
@@ -616,6 +617,16 @@ html:has(.about-dialog:modal) { overflow: hidden; scrollbar-gutter: stable; }
   font-family: var(--font-korean);
   word-break: keep-all;
 }
+#page-subtitle[lang="ja"],
+#color-key[lang="ja"],
+.superscription-title[lang="ja"],
+.status-chip[lang="ja"],
+.omitted-note[lang="ja"],
+.unit-note[lang="ja"],
+.structural-note-card[lang="ja"] {
+  font-family: var(--font-japanese);
+  line-break: strict;
+}
 
 /* Alphabet Column */
 .letter-cell {
@@ -712,14 +723,16 @@ html:has(.about-dialog:modal) { overflow: hidden; scrollbar-gutter: stable; }
   line-height: 1.78;
 }
 .secondary-translation[lang="zh-Hans"] .sec-word,
-.secondary-translation[lang="zh-Hant"] .sec-word {
+.secondary-translation[lang="zh-Hant"] .sec-word,
+.secondary-translation[lang="ja"] .sec-word {
   padding: 0.04em 0.05em;
 }
 .secondary-translation[lang="es"],
 .secondary-translation[lang="pt"],
 .secondary-translation[lang="fr"],
 .secondary-translation[lang="de"],
-.secondary-translation[lang="ru"] {
+.secondary-translation[lang="ru"],
+.secondary-translation[lang="id"] {
   direction: ltr;
   text-align: left;
   line-height: 1.65;
@@ -737,6 +750,14 @@ html:has(.about-dialog:modal) { overflow: hidden; scrollbar-gutter: stable; }
   font-family: var(--font-korean);
   line-height: 1.75;
   word-break: keep-all;
+}
+.secondary-translation[lang="ja"] {
+  direction: ltr;
+  text-align: left;
+  font-family: var(--font-japanese);
+  font-size: 0.98rem;
+  line-height: 1.78;
+  line-break: strict;
 }
 .unit-note {
   grid-column: 2 / -1;
@@ -948,6 +969,10 @@ html:has(.about-dialog:modal) { overflow: hidden; scrollbar-gutter: stable; }
 .pop-sec-dd[lang="ko"] {
   font-family: var(--font-korean);
   word-break: keep-all;
+}
+.pop-sec-dd[lang="ja"] {
+  font-family: var(--font-japanese);
+  line-break: strict;
 }
 .pop-code {
   font-family: var(--bb-font-mono);

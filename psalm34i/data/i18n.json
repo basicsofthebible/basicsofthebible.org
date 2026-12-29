@@ -99,6 +99,24 @@
       "legend_yahweh": "HERR / Jahwe",
       "badge_omitted": "AUSGELASSEN",
       "badge_extra": "ZUSÄTZLICH"
+    },
+    "id": {
+      "intro": "Akrostik Ibrani interaktif dengan terjemahan paralel — arahkan kursor atau ketuk kata mana saja untuk melihat keselarasan dan rincian leksikon.",
+      "superscription": "JUDUL MAZMUR",
+      "legend_initial": "Huruf awal akrostik",
+      "legend_opening": "Pasangan kata pembuka",
+      "legend_yahweh": "TUHAN / Yahweh",
+      "badge_omitted": "DIHILANGKAN",
+      "badge_extra": "TAMBAHAN"
+    },
+    "ja": {
+      "intro": "インタラクティブ・ヘブライ語いろは詩（アクロスティック）対照版 — 語句にカーソルを合わせるかタップすると、対応関係と原語辞典が表示されます。",
+      "superscription": "表題",
+      "legend_initial": "アクロスティック頭文字",
+      "legend_opening": "対応する冒頭語",
+      "legend_yahweh": "主 / ヤハウェ",
+      "badge_omitted": "省略",
+      "badge_extra": "追加"
     }
   }
 }

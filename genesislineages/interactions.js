@@ -20,7 +20,7 @@ function facts(person, view, chronology) {
   return entries.filter(([, value]) => value);
 }
 
-export function connectPeople(root, people, chronology) {
+export function connectPeople(root, people, chronology, onSelect = null) {
   const byId = new Map(people.map(person => [person.id, person]));
   const views = new Map();
   const tooltip = document.getElementById("chart-tooltip");
@@ -164,6 +164,7 @@ export function connectPeople(root, people, chronology) {
     selectionView = entry.view;
     status.textContent = `${entry.person.name} selected. Details available.`;
     showDetails(entry.person);
+    onSelect?.(entry.person, entry.view);
     paint();
   }
 

@@ -1,0 +1,11 @@
+{% assign current = include.current | default: "" %}
+<aside class="note-sm" aria-label="Explore Biblical Acrostics">
+  <p><strong>Explore Biblical Acrostics</strong></p>
+  <ul>
+    <li>{% if current == "psalm25" %}<strong>Psalm 25 — Hebrew Acrostic Chart</strong> (current){% else %}<a href="/projects/psalm25/">Psalm 25 — Hebrew Acrostic Chart</a>{% endif %}</li>
+    <li>{% if current == "psalm34interactive" %}<strong>Psalm 34 Interactive — Multilingual Acrostic</strong> (current){% else %}<a href="/projects/psalm34interactive/">Psalm 34 Interactive — Multilingual Acrostic</a>{% endif %}</li>
+    <li>{% if current == "psalm34" %}<strong>Psalm 34 — Static Hebrew Acrostic Chart</strong> (current){% else %}<a href="/projects/psalm34/">Psalm 34 — Static Hebrew Acrostic Chart</a>{% endif %}</li>
+    <li>{% if current == "psalm111-112" %}<strong>Psalms 111–112 — Hebrew Acrostics in Parallel</strong> (current){% else %}<a href="/projects/psalm111-112/">Psalms 111–112 — Hebrew Acrostics in Parallel</a>{% endif %}</li>
+    <li>{% if current == "psalm119" %}<strong>Psalm 119 — Hebrew Acrostic with Word Highlights</strong> (current){% else %}<a href="/projects/psalm119/">Psalm 119 — Hebrew Acrostic with Word Highlights</a>{% endif %}</li>
+  </ul>
+</aside>

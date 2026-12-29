@@ -4,6 +4,22 @@ import { connectPeople } from "./interactions.js";
 const root = document.documentElement;
 const themeToggle = document.getElementById("theme-toggle");
 
+function trackEvent(name, params = {}) {
+  if (typeof window.gtag !== "function") return;
+  try {
+    window.gtag("event", name, params);
+  } catch {}
+}
+
+document.addEventListener("click", event => {
+  const link = event.target?.closest?.("a[href]");
+  if (!link) return;
+  const href = link.getAttribute("href") || "";
+  if (!href || href.startsWith("#")) return;
+  const target = link.id || link.className.trim().split(/\s+/)[0] || href;
+  trackEvent("gl_outbound_click", { target });
+});
+
 function setThemeControl() {
   const dark = root.dataset.theme === "dark";
   const label = dark ? "Switch to light mode" : "Switch to dark mode";
@@ -20,6 +36,7 @@ themeToggle.addEventListener("click", () => {
   root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
   try { localStorage.setItem("genesis_lineages_theme", root.dataset.theme); } catch {}
   setThemeControl();
+  trackEvent("gl_toggle", { feature: "theme", state: root.dataset.theme });
 });
 document.getElementById("footer-year").textContent = new Date().getFullYear();
 
@@ -29,6 +46,7 @@ const aboutContent = aboutDialog.querySelector(".about-content");
 aboutButton.addEventListener("click", () => {
   aboutDialog.showModal();
   aboutContent.scrollTop = 0;
+  trackEvent("gl_toggle", { feature: "about_dialog", state: "open" });
 });
 aboutDialog.addEventListener("keydown", event => {
   // Let the browser dismiss the dialog without passing Escape to the chart.
@@ -75,7 +93,13 @@ async function loadGenealogy() {
     buildTable(people, chronology);
     const genealogy = document.getElementById("genealogy");
     genealogy.hidden = false;
-    const interaction = connectPeople(genealogy, people, chronology);
+    const interaction = connectPeople(genealogy, people, chronology, (person, view) => {
+      trackEvent("gl_person_select", {
+        person_id: person.id,
+        person_name: person.name,
+        view: view?.id || "chart",
+      });
+    });
     interaction.refresh(document.getElementById("value-rows"));
     const chartRenderers = {
       timeline: (container, width) => timeline(container, width, people, chronology),

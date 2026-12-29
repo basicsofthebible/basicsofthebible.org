@@ -29,6 +29,24 @@ const LANG_STORAGE_KEY = "bb_acrostic_lang";
 const ZH_SCRIPT_KEY = "bb_acrostic_zh_script";
 const ZH_DEITY_KEY = "bb_acrostic_zh_deity";
 
+let activePassageId = "acrostic";
+
+function trackEvent(name, params = {}) {
+  if (typeof window.gtag !== "function") return;
+  try {
+    window.gtag("event", name, { passage: activePassageId, ...params });
+  } catch {}
+}
+
+document.addEventListener("click", event => {
+  const link = event.target?.closest?.("a[href]");
+  if (!link) return;
+  const href = link.getAttribute("href") || "";
+  if (!href || href.startsWith("#")) return;
+  const target = link.id || link.className.trim().split(/\s+/)[0] || href;
+  trackEvent("acrostic_outbound_click", { target });
+});
+
 function setThemeControl() {
   const dark = root.dataset.theme === "dark";
   const label = dark ? "Switch to light mode" : "Switch to dark mode";
@@ -47,6 +65,7 @@ themeToggle.addEventListener("click", () => {
   root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
   try { localStorage.setItem(THEME_STORAGE_KEY, root.dataset.theme); } catch {}
   setThemeControl();
+  trackEvent("acrostic_toggle", { feature: "theme", state: root.dataset.theme });
 });
 
 aboutButton.addEventListener("click", () => {
@@ -102,6 +121,11 @@ async function init() {
     ]);
 
     const title = config.title || "Hebrew Acrostic";
+    activePassageId =
+      String(config.id || "").replace(/i$/, "") ||
+      (passage.metadata?.book_name
+        ? `${passage.metadata.book_name.toLowerCase()}${passage.metadata.chapter ?? ""}`
+        : "acrostic");
     document.title = `${title} Interactive · Basics of the Bible`;
     document.getElementById("page-title").textContent = title;
     const projectLink = document.getElementById("project-link");
@@ -284,6 +308,11 @@ async function init() {
       getLangState: () => langState,
       onClose: () => interactionApi?.clearPin(),
     });
+    const origPopoverOpen = popover.open.bind(popover);
+    popover.open = (...args) => {
+      trackEvent("acrostic_word_popover", { lang: getUiLang() });
+      return origPopoverOpen(...args);
+    };
 
     interactionApi = connectInteractions({
       container: appEl,
@@ -296,6 +325,7 @@ async function init() {
       highlightsToggle.setAttribute("aria-pressed", String(highlightsEnabled));
       try { localStorage.setItem(HIGHLIGHTS_STORAGE_KEY, highlightsEnabled ? "on" : "off"); } catch {}
       applyHighlightsState(config, appEl, highlightsEnabled);
+      trackEvent("acrostic_toggle", { feature: "highlights", state: highlightsEnabled ? "on" : "off" });
     });
 
     function onLanguageStateChange() {
@@ -310,18 +340,21 @@ async function init() {
       langState.lang = validLangIds.has(langSelect.value) ? langSelect.value : "off";
       try { localStorage.setItem(LANG_STORAGE_KEY, langState.lang); } catch {}
       onLanguageStateChange();
+      trackEvent("acrostic_language_change", { lang: getUiLang() });
     });
 
     zhScriptBtn.addEventListener("click", () => {
       langState.zhScript = langState.zhScript === "hans" ? "hant" : "hans";
       try { localStorage.setItem(ZH_SCRIPT_KEY, langState.zhScript); } catch {}
       onLanguageStateChange();
+      trackEvent("acrostic_language_change", { lang: getUiLang() });
     });
 
     zhDeityBtn.addEventListener("click", () => {
       langState.zhDeity = langState.zhDeity === "shen" ? "shangdi" : "shen";
       try { localStorage.setItem(ZH_DEITY_KEY, langState.zhDeity); } catch {}
       onLanguageStateChange();
+      trackEvent("acrostic_toggle", { feature: "zh_deity", state: langState.zhDeity });
     });
 
     cantToggle.addEventListener("click", () => {
@@ -329,6 +362,7 @@ async function init() {
       cantToggle.setAttribute("aria-pressed", String(showCantillation));
       updateCantillationInDom(appEl, wordMap, showCantillation);
       popover.refreshHebrew();
+      trackEvent("acrostic_toggle", { feature: "cantillation", state: showCantillation ? "on" : "off" });
     });
 
     controlsBar.hidden = false;

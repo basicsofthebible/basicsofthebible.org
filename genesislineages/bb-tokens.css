@@ -46,6 +46,9 @@
   --bb-red-fill: #990000;
   --bb-red-accent: #990000;
 
+  /* ── Canonical Purple Token (Print-True) ───────────────────────────────── */
+  --bb-purple-accent: #803695; /* Print-true purple (~CMYK 60/90/0/0 SWOP v2); avoids blue shift on color laser printers */
+
   /* ── Typography (Hydejack Native System Stacks) ────────────────────────── */
   --bb-font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
     "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans",
@@ -122,6 +125,9 @@ body.dark-mode {
   --bb-red-fill: #990000;
   --bb-red-accent: #FF4545;
 
+  /* Canonical Purple in Dark Mode */
+  --bb-purple-accent: #c68de0;
+
   /* Data & Visualization Dark Adaptations */
   --bb-cat-gold: #d5ac56;
   --bb-cat-slate: #4a5a6d;
@@ -159,6 +165,8 @@ body.dark-mode {
 
     --bb-red-fill: #990000;
     --bb-red-accent: #FF4545;
+
+    --bb-purple-accent: #c68de0;
 
     --bb-cat-gold: #d5ac56;
     --bb-cat-slate: #4a5a6d;
